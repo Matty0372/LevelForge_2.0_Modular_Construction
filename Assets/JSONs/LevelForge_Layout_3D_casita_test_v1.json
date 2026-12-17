@@ -1,0 +1,5894 @@
+{
+    "formatVersion": 1,
+    "width": 9,
+    "depth": 9,
+    "cellSize": 4.0,
+    "wallHeight": 4.0,
+    "hasEntrance": true,
+    "useRealDoorway": true,
+    "entranceConfigVersion": 1,
+    "generationConfigVersion": 2,
+    "floorMode": 0,
+    "colliderPolicy": 0,
+    "excludedColliderMode": 1,
+    "hasUnifiedFloorGeometry": false,
+    "unifiedFloorPosition": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+    },
+    "unifiedFloorRotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 0.0
+    },
+    "unifiedFloorScale": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+    },
+    "entranceSide": 1,
+    "entranceIndex": 4,
+    "hasAppearance": false,
+    "themePreset": 0,
+    "floorColor": {
+        "r": 0.0,
+        "g": 0.0,
+        "b": 0.0,
+        "a": 0.0
+    },
+    "wallColor": {
+        "r": 0.0,
+        "g": 0.0,
+        "b": 0.0,
+        "a": 0.0
+    },
+    "doorColor": {
+        "r": 0.0,
+        "g": 0.0,
+        "b": 0.0,
+        "a": 0.0
+    },
+    "propColor": {
+        "r": 0.0,
+        "g": 0.0,
+        "b": 0.0,
+        "a": 0.0
+    },
+    "includePrefabInstances": false,
+    "pieces": [
+        {
+            "pieceType": 0,
+            "x": 0,
+            "z": 0,
+            "layer": 0,
+            "localPosition": {
+                "x": 2.0,
+                "y": -0.05999999865889549,
+                "z": 2.0
+            },
+            "localRotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            },
+            "localScale": {
+                "x": 3.9200000762939453,
+                "y": 0.11999999731779099,
+                "z": 3.9200000762939453
+            },
+            "prefabGuid": "",
+            "isOpenDoorFrame": false
+        },
+        {
+            "pieceType": 0,
+            "x": 1,
+            "z": 0,
+            "layer": 0,
+            "localPosition": {
+                "x": 6.0,
+                "y": -0.05999999865889549,
+                "z": 2.0
+            },
+            "localRotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            },
+            "localScale": {
+                "x": 3.9200000762939453,
+                "y": 0.11999999731779099,
+                "z": 3.9200000762939453
+            },
+            "prefabGuid": "",
+            "isOpenDoorFrame": false
+        },
+        {
+            "pieceType": 0,
+            "x": 2,
+            "z": 0,
+            "layer": 0,
+            "localPosition": {
+                "x": 10.0,
+                "y": -0.05999999865889549,
+                "z": 2.0
+            },
+            "localRotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            },
+            "localScale": {
+                "x": 3.9200000762939453,
+                "y": 0.11999999731779099,
+                "z": 3.9200000762939453
+            },
+            "prefabGuid": "",
+            "isOpenDoorFrame": false
+        },
+        {
+            "pieceType": 0,
+            "x": 3,
+            "z": 0,
+            "layer": 0,
+            "localPosition": {
+                "x": 14.0,
+                "y": -0.05999999865889549,
+                "z": 2.0
+            },
+            "localRotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            },
+            "localScale": {
+                "x": 3.9200000762939453,
+                "y": 0.11999999731779099,
+                "z": 3.9200000762939453
+            },
+            "prefabGuid": "",
+            "isOpenDoorFrame": false
+        },
+        {
+            "pieceType": 0,
+            "x": 4,
+            "z": 0,
+            "layer": 0,
+            "localPosition": {
+                "x": 18.0,
+                "y": -0.05999999865889549,
+                "z": 2.0
+            },
+            "localRotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            },
+            "localScale": {
+                "x": 3.9200000762939453,
+                "y": 0.11999999731779099,
+                "z": 3.9200000762939453
+            },
+            "prefabGuid": "",
+            "isOpenDoorFrame": false
+        },
+        {
+            "pieceType": 0,
+            "x": 5,
+            "z": 0,
+            "layer": 0,
+            "localPosition": {
+                "x": 22.0,
+                "y": -0.05999999865889549,
+                "z": 2.0
+            },
+            "localRotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            },
+            "localScale": {
+                "x": 3.9200000762939453,
+                "y": 0.11999999731779099,
+                "z": 3.9200000762939453
+            },
+            "prefabGuid": "",
+            "isOpenDoorFrame": false
+        },
+        {
+            "pieceType": 0,
+            "x": 6,
+            "z": 0,
+            "layer": 0,
+            "localPosition": {
+                "x": 26.0,
+                "y": -0.05999999865889549,
+                "z": 2.0
+            },
+            "localRotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            },
+            "localScale": {
+                "x": 3.9200000762939453,
+                "y": 0.11999999731779099,
+                "z": 3.9200000762939453
+            },
+            "prefabGuid": "",
+            "isOpenDoorFrame": false
+        },
+        {
+            "pieceType": 0,
+            "x": 7,
+            "z": 0,
+            "layer": 0,
+            "localPosition": {
+                "x": 30.0,
+                "y": -0.05999999865889549,
+                "z": 2.0
+            },
+            "localRotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            },
+            "localScale": {
+                "x": 3.9200000762939453,
+                "y": 0.11999999731779099,
+                "z": 3.9200000762939453
+            },
+            "prefabGuid": "",
+            "isOpenDoorFrame": false
+        },
+        {
+            "pieceType": 0,
+            "x": 8,
+            "z": 0,
+            "layer": 0,
+            "localPosition": {
+                "x": 34.0,
+                "y": -0.05999999865889549,
+                "z": 2.0
+            },
+            "localRotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            },
+            "localScale": {
+                "x": 3.9200000762939453,
+                "y": 0.11999999731779099,
+                "z": 3.9200000762939453
+            },
+            "prefabGuid": "",
+            "isOpenDoorFrame": false
+        },
+        {
+            "pieceType": 0,
+            "x": 0,
+            "z": 1,
+            "layer": 0,
+            "localPosition": {
+                "x": 2.0,
+                "y": -0.05999999865889549,
+                "z": 6.0
+            },
+            "localRotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            },
+            "localScale": {
+                "x": 3.9200000762939453,
+                "y": 0.11999999731779099,
+                "z": 3.9200000762939453
+            },
+            "prefabGuid": "",
+            "isOpenDoorFrame": false
+        },
+        {
+            "pieceType": 0,
+            "x": 1,
+            "z": 1,
+            "layer": 0,
+            "localPosition": {
+                "x": 6.0,
+                "y": -0.05999999865889549,
+                "z": 6.0
+            },
+            "localRotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            },
+            "localScale": {
+                "x": 3.9200000762939453,
+                "y": 0.11999999731779099,
+                "z": 3.9200000762939453
+            },
+            "prefabGuid": "",
+            "isOpenDoorFrame": false
+        },
+        {
+            "pieceType": 0,
+            "x": 2,
+            "z": 1,
+            "layer": 0,
+            "localPosition": {
+                "x": 10.0,
+                "y": -0.05999999865889549,
+                "z": 6.0
+            },
+            "localRotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            },
+            "localScale": {
+                "x": 3.9200000762939453,
+                "y": 0.11999999731779099,
+                "z": 3.9200000762939453
+            },
+            "prefabGuid": "",
+            "isOpenDoorFrame": false
+        },
+        {
+            "pieceType": 0,
+            "x": 3,
+            "z": 1,
+            "layer": 0,
+            "localPosition": {
+                "x": 14.0,
+                "y": -0.05999999865889549,
+                "z": 6.0
+            },
+            "localRotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            },
+            "localScale": {
+                "x": 3.9200000762939453,
+                "y": 0.11999999731779099,
+                "z": 3.9200000762939453
+            },
+            "prefabGuid": "",
+            "isOpenDoorFrame": false
+        },
+        {
+            "pieceType": 0,
+            "x": 4,
+            "z": 1,
+            "layer": 0,
+            "localPosition": {
+                "x": 18.0,
+                "y": -0.05999999865889549,
+                "z": 6.0
+            },
+            "localRotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            },
+            "localScale": {
+                "x": 3.9200000762939453,
+                "y": 0.11999999731779099,
+                "z": 3.9200000762939453
+            },
+            "prefabGuid": "",
+            "isOpenDoorFrame": false
+        },
+        {
+            "pieceType": 0,
+            "x": 5,
+            "z": 1,
+            "layer": 0,
+            "localPosition": {
+                "x": 22.0,
+                "y": -0.05999999865889549,
+                "z": 6.0
+            },
+            "localRotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            },
+            "localScale": {
+                "x": 3.9200000762939453,
+                "y": 0.11999999731779099,
+                "z": 3.9200000762939453
+            },
+            "prefabGuid": "",
+            "isOpenDoorFrame": false
+        },
+        {
+            "pieceType": 0,
+            "x": 6,
+            "z": 1,
+            "layer": 0,
+            "localPosition": {
+                "x": 26.0,
+                "y": -0.05999999865889549,
+                "z": 6.0
+            },
+            "localRotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            },
+            "localScale": {
+                "x": 3.9200000762939453,
+                "y": 0.11999999731779099,
+                "z": 3.9200000762939453
+            },
+            "prefabGuid": "",
+            "isOpenDoorFrame": false
+        },
+        {
+            "pieceType": 0,
+            "x": 7,
+            "z": 1,
+            "layer": 0,
+            "localPosition": {
+                "x": 30.0,
+                "y": -0.05999999865889549,
+                "z": 6.0
+            },
+            "localRotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            },
+            "localScale": {
+                "x": 3.9200000762939453,
+                "y": 0.11999999731779099,
+                "z": 3.9200000762939453
+            },
+            "prefabGuid": "",
+            "isOpenDoorFrame": false
+        },
+        {
+            "pieceType": 0,
+            "x": 8,
+            "z": 1,
+            "layer": 0,
+            "localPosition": {
+                "x": 34.0,
+                "y": -0.05999999865889549,
+                "z": 6.0
+            },
+            "localRotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            },
+            "localScale": {
+                "x": 3.9200000762939453,
+                "y": 0.11999999731779099,
+                "z": 3.9200000762939453
+            },
+            "prefabGuid": "",
+            "isOpenDoorFrame": false
+        },
+        {
+            "pieceType": 0,
+            "x": 0,
+            "z": 2,
+            "layer": 0,
+            "localPosition": {
+                "x": 2.0,
+                "y": -0.05999999865889549,
+                "z": 10.0
+            },
+            "localRotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            },
+            "localScale": {
+                "x": 3.9200000762939453,
+                "y": 0.11999999731779099,
+                "z": 3.9200000762939453
+            },
+            "prefabGuid": "",
+            "isOpenDoorFrame": false
+        },
+        {
+            "pieceType": 0,
+            "x": 1,
+            "z": 2,
+            "layer": 0,
+            "localPosition": {
+                "x": 6.0,
+                "y": -0.05999999865889549,
+                "z": 10.0
+            },
+            "localRotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            },
+            "localScale": {
+                "x": 3.9200000762939453,
+                "y": 0.11999999731779099,
+                "z": 3.9200000762939453
+            },
+            "prefabGuid": "",
+            "isOpenDoorFrame": false
+        },
+        {
+            "pieceType": 0,
+            "x": 2,
+            "z": 2,
+            "layer": 0,
+            "localPosition": {
+                "x": 10.0,
+                "y": -0.05999999865889549,
+                "z": 10.0
+            },
+            "localRotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            },
+            "localScale": {
+                "x": 3.9200000762939453,
+                "y": 0.11999999731779099,
+                "z": 3.9200000762939453
+            },
+            "prefabGuid": "",
+            "isOpenDoorFrame": false
+        },
+        {
+            "pieceType": 0,
+            "x": 3,
+            "z": 2,
+            "layer": 0,
+            "localPosition": {
+                "x": 14.0,
+                "y": -0.05999999865889549,
+                "z": 10.0
+            },
+            "localRotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            },
+            "localScale": {
+                "x": 3.9200000762939453,
+                "y": 0.11999999731779099,
+                "z": 3.9200000762939453
+            },
+            "prefabGuid": "",
+            "isOpenDoorFrame": false
+        },
+        {
+            "pieceType": 0,
+            "x": 4,
+            "z": 2,
+            "layer": 0,
+            "localPosition": {
+                "x": 18.0,
+                "y": -0.05999999865889549,
+                "z": 10.0
+            },
+            "localRotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            },
+            "localScale": {
+                "x": 3.9200000762939453,
+                "y": 0.11999999731779099,
+                "z": 3.9200000762939453
+            },
+            "prefabGuid": "",
+            "isOpenDoorFrame": false
+        },
+        {
+            "pieceType": 0,
+            "x": 5,
+            "z": 2,
+            "layer": 0,
+            "localPosition": {
+                "x": 22.0,
+                "y": -0.05999999865889549,
+                "z": 10.0
+            },
+            "localRotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            },
+            "localScale": {
+                "x": 3.9200000762939453,
+                "y": 0.11999999731779099,
+                "z": 3.9200000762939453
+            },
+            "prefabGuid": "",
+            "isOpenDoorFrame": false
+        },
+        {
+            "pieceType": 0,
+            "x": 6,
+            "z": 2,
+            "layer": 0,
+            "localPosition": {
+                "x": 26.0,
+                "y": -0.05999999865889549,
+                "z": 10.0
+            },
+            "localRotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            },
+            "localScale": {
+                "x": 3.9200000762939453,
+                "y": 0.11999999731779099,
+                "z": 3.9200000762939453
+            },
+            "prefabGuid": "",
+            "isOpenDoorFrame": false
+        },
+        {
+            "pieceType": 0,
+            "x": 7,
+            "z": 2,
+            "layer": 0,
+            "localPosition": {
+                "x": 30.0,
+                "y": -0.05999999865889549,
+                "z": 10.0
+            },
+            "localRotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            },
+            "localScale": {
+                "x": 3.9200000762939453,
+                "y": 0.11999999731779099,
+                "z": 3.9200000762939453
+            },
+            "prefabGuid": "",
+            "isOpenDoorFrame": false
+        },
+        {
+            "pieceType": 0,
+            "x": 8,
+            "z": 2,
+            "layer": 0,
+            "localPosition": {
+                "x": 34.0,
+                "y": -0.05999999865889549,
+                "z": 10.0
+            },
+            "localRotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            },
+            "localScale": {
+                "x": 3.9200000762939453,
+                "y": 0.11999999731779099,
+                "z": 3.9200000762939453
+            },
+            "prefabGuid": "",
+            "isOpenDoorFrame": false
+        },
+        {
+            "pieceType": 0,
+            "x": 0,
+            "z": 3,
+            "layer": 0,
+            "localPosition": {
+                "x": 2.0,
+                "y": -0.05999999865889549,
+                "z": 14.0
+            },
+            "localRotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            },
+            "localScale": {
+                "x": 3.9200000762939453,
+                "y": 0.11999999731779099,
+                "z": 3.9200000762939453
+            },
+            "prefabGuid": "",
+            "isOpenDoorFrame": false
+        },
+        {
+            "pieceType": 0,
+            "x": 1,
+            "z": 3,
+            "layer": 0,
+            "localPosition": {
+                "x": 6.0,
+                "y": -0.05999999865889549,
+                "z": 14.0
+            },
+            "localRotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            },
+            "localScale": {
+                "x": 3.9200000762939453,
+                "y": 0.11999999731779099,
+                "z": 3.9200000762939453
+            },
+            "prefabGuid": "",
+            "isOpenDoorFrame": false
+        },
+        {
+            "pieceType": 0,
+            "x": 2,
+            "z": 3,
+            "layer": 0,
+            "localPosition": {
+                "x": 10.0,
+                "y": -0.05999999865889549,
+                "z": 14.0
+            },
+            "localRotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            },
+            "localScale": {
+                "x": 3.9200000762939453,
+                "y": 0.11999999731779099,
+                "z": 3.9200000762939453
+            },
+            "prefabGuid": "",
+            "isOpenDoorFrame": false
+        },
+        {
+            "pieceType": 0,
+            "x": 3,
+            "z": 3,
+            "layer": 0,
+            "localPosition": {
+                "x": 14.0,
+                "y": -0.05999999865889549,
+                "z": 14.0
+            },
+            "localRotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            },
+            "localScale": {
+                "x": 3.9200000762939453,
+                "y": 0.11999999731779099,
+                "z": 3.9200000762939453
+            },
+            "prefabGuid": "",
+            "isOpenDoorFrame": false
+        },
+        {
+            "pieceType": 0,
+            "x": 4,
+            "z": 3,
+            "layer": 0,
+            "localPosition": {
+                "x": 18.0,
+                "y": -0.05999999865889549,
+                "z": 14.0
+            },
+            "localRotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            },
+            "localScale": {
+                "x": 3.9200000762939453,
+                "y": 0.11999999731779099,
+                "z": 3.9200000762939453
+            },
+            "prefabGuid": "",
+            "isOpenDoorFrame": false
+        },
+        {
+            "pieceType": 0,
+            "x": 5,
+            "z": 3,
+            "layer": 0,
+            "localPosition": {
+                "x": 22.0,
+                "y": -0.05999999865889549,
+                "z": 14.0
+            },
+            "localRotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            },
+            "localScale": {
+                "x": 3.9200000762939453,
+                "y": 0.11999999731779099,
+                "z": 3.9200000762939453
+            },
+            "prefabGuid": "",
+            "isOpenDoorFrame": false
+        },
+        {
+            "pieceType": 0,
+            "x": 6,
+            "z": 3,
+            "layer": 0,
+            "localPosition": {
+                "x": 26.0,
+                "y": -0.05999999865889549,
+                "z": 14.0
+            },
+            "localRotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            },
+            "localScale": {
+                "x": 3.9200000762939453,
+                "y": 0.11999999731779099,
+                "z": 3.9200000762939453
+            },
+            "prefabGuid": "",
+            "isOpenDoorFrame": false
+        },
+        {
+            "pieceType": 0,
+            "x": 7,
+            "z": 3,
+            "layer": 0,
+            "localPosition": {
+                "x": 30.0,
+                "y": -0.05999999865889549,
+                "z": 14.0
+            },
+            "localRotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            },
+            "localScale": {
+                "x": 3.9200000762939453,
+                "y": 0.11999999731779099,
+                "z": 3.9200000762939453
+            },
+            "prefabGuid": "",
+            "isOpenDoorFrame": false
+        },
+        {
+            "pieceType": 0,
+            "x": 8,
+            "z": 3,
+            "layer": 0,
+            "localPosition": {
+                "x": 34.0,
+                "y": -0.05999999865889549,
+                "z": 14.0
+            },
+            "localRotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            },
+            "localScale": {
+                "x": 3.9200000762939453,
+                "y": 0.11999999731779099,
+                "z": 3.9200000762939453
+            },
+            "prefabGuid": "",
+            "isOpenDoorFrame": false
+        },
+        {
+            "pieceType": 0,
+            "x": 0,
+            "z": 4,
+            "layer": 0,
+            "localPosition": {
+                "x": 2.0,
+                "y": -0.05999999865889549,
+                "z": 18.0
+            },
+            "localRotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            },
+            "localScale": {
+                "x": 3.9200000762939453,
+                "y": 0.11999999731779099,
+                "z": 3.9200000762939453
+            },
+            "prefabGuid": "",
+            "isOpenDoorFrame": false
+        },
+        {
+            "pieceType": 0,
+            "x": 1,
+            "z": 4,
+            "layer": 0,
+            "localPosition": {
+                "x": 6.0,
+                "y": -0.05999999865889549,
+                "z": 18.0
+            },
+            "localRotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            },
+            "localScale": {
+                "x": 3.9200000762939453,
+                "y": 0.11999999731779099,
+                "z": 3.9200000762939453
+            },
+            "prefabGuid": "",
+            "isOpenDoorFrame": false
+        },
+        {
+            "pieceType": 0,
+            "x": 2,
+            "z": 4,
+            "layer": 0,
+            "localPosition": {
+                "x": 10.0,
+                "y": -0.05999999865889549,
+                "z": 18.0
+            },
+            "localRotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            },
+            "localScale": {
+                "x": 3.9200000762939453,
+                "y": 0.11999999731779099,
+                "z": 3.9200000762939453
+            },
+            "prefabGuid": "",
+            "isOpenDoorFrame": false
+        },
+        {
+            "pieceType": 0,
+            "x": 3,
+            "z": 4,
+            "layer": 0,
+            "localPosition": {
+                "x": 14.0,
+                "y": -0.05999999865889549,
+                "z": 18.0
+            },
+            "localRotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            },
+            "localScale": {
+                "x": 3.9200000762939453,
+                "y": 0.11999999731779099,
+                "z": 3.9200000762939453
+            },
+            "prefabGuid": "",
+            "isOpenDoorFrame": false
+        },
+        {
+            "pieceType": 0,
+            "x": 4,
+            "z": 4,
+            "layer": 0,
+            "localPosition": {
+                "x": 18.0,
+                "y": -0.05999999865889549,
+                "z": 18.0
+            },
+            "localRotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            },
+            "localScale": {
+                "x": 3.9200000762939453,
+                "y": 0.11999999731779099,
+                "z": 3.9200000762939453
+            },
+            "prefabGuid": "",
+            "isOpenDoorFrame": false
+        },
+        {
+            "pieceType": 0,
+            "x": 5,
+            "z": 4,
+            "layer": 0,
+            "localPosition": {
+                "x": 22.0,
+                "y": -0.05999999865889549,
+                "z": 18.0
+            },
+            "localRotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            },
+            "localScale": {
+                "x": 3.9200000762939453,
+                "y": 0.11999999731779099,
+                "z": 3.9200000762939453
+            },
+            "prefabGuid": "",
+            "isOpenDoorFrame": false
+        },
+        {
+            "pieceType": 0,
+            "x": 6,
+            "z": 4,
+            "layer": 0,
+            "localPosition": {
+                "x": 26.0,
+                "y": -0.05999999865889549,
+                "z": 18.0
+            },
+            "localRotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            },
+            "localScale": {
+                "x": 3.9200000762939453,
+                "y": 0.11999999731779099,
+                "z": 3.9200000762939453
+            },
+            "prefabGuid": "",
+            "isOpenDoorFrame": false
+        },
+        {
+            "pieceType": 0,
+            "x": 7,
+            "z": 4,
+            "layer": 0,
+            "localPosition": {
+                "x": 30.0,
+                "y": -0.05999999865889549,
+                "z": 18.0
+            },
+            "localRotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            },
+            "localScale": {
+                "x": 3.9200000762939453,
+                "y": 0.11999999731779099,
+                "z": 3.9200000762939453
+            },
+            "prefabGuid": "",
+            "isOpenDoorFrame": false
+        },
+        {
+            "pieceType": 0,
+            "x": 8,
+            "z": 4,
+            "layer": 0,
+            "localPosition": {
+                "x": 34.0,
+                "y": -0.05999999865889549,
+                "z": 18.0
+            },
+            "localRotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            },
+            "localScale": {
+                "x": 3.9200000762939453,
+                "y": 0.11999999731779099,
+                "z": 3.9200000762939453
+            },
+            "prefabGuid": "",
+            "isOpenDoorFrame": false
+        },
+        {
+            "pieceType": 0,
+            "x": 0,
+            "z": 5,
+            "layer": 0,
+            "localPosition": {
+                "x": 2.0,
+                "y": -0.05999999865889549,
+                "z": 22.0
+            },
+            "localRotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            },
+            "localScale": {
+                "x": 3.9200000762939453,
+                "y": 0.11999999731779099,
+                "z": 3.9200000762939453
+            },
+            "prefabGuid": "",
+            "isOpenDoorFrame": false
+        },
+        {
+            "pieceType": 0,
+            "x": 1,
+            "z": 5,
+            "layer": 0,
+            "localPosition": {
+                "x": 6.0,
+                "y": -0.05999999865889549,
+                "z": 22.0
+            },
+            "localRotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            },
+            "localScale": {
+                "x": 3.9200000762939453,
+                "y": 0.11999999731779099,
+                "z": 3.9200000762939453
+            },
+            "prefabGuid": "",
+            "isOpenDoorFrame": false
+        },
+        {
+            "pieceType": 0,
+            "x": 2,
+            "z": 5,
+            "layer": 0,
+            "localPosition": {
+                "x": 10.0,
+                "y": -0.05999999865889549,
+                "z": 22.0
+            },
+            "localRotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            },
+            "localScale": {
+                "x": 3.9200000762939453,
+                "y": 0.11999999731779099,
+                "z": 3.9200000762939453
+            },
+            "prefabGuid": "",
+            "isOpenDoorFrame": false
+        },
+        {
+            "pieceType": 0,
+            "x": 3,
+            "z": 5,
+            "layer": 0,
+            "localPosition": {
+                "x": 14.0,
+                "y": -0.05999999865889549,
+                "z": 22.0
+            },
+            "localRotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            },
+            "localScale": {
+                "x": 3.9200000762939453,
+                "y": 0.11999999731779099,
+                "z": 3.9200000762939453
+            },
+            "prefabGuid": "",
+            "isOpenDoorFrame": false
+        },
+        {
+            "pieceType": 0,
+            "x": 4,
+            "z": 5,
+            "layer": 0,
+            "localPosition": {
+                "x": 18.0,
+                "y": -0.05999999865889549,
+                "z": 22.0
+            },
+            "localRotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            },
+            "localScale": {
+                "x": 3.9200000762939453,
+                "y": 0.11999999731779099,
+                "z": 3.9200000762939453
+            },
+            "prefabGuid": "",
+            "isOpenDoorFrame": false
+        },
+        {
+            "pieceType": 0,
+            "x": 5,
+            "z": 5,
+            "layer": 0,
+            "localPosition": {
+                "x": 22.0,
+                "y": -0.05999999865889549,
+                "z": 22.0
+            },
+            "localRotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            },
+            "localScale": {
+                "x": 3.9200000762939453,
+                "y": 0.11999999731779099,
+                "z": 3.9200000762939453
+            },
+            "prefabGuid": "",
+            "isOpenDoorFrame": false
+        },
+        {
+            "pieceType": 0,
+            "x": 6,
+            "z": 5,
+            "layer": 0,
+            "localPosition": {
+                "x": 26.0,
+                "y": -0.05999999865889549,
+                "z": 22.0
+            },
+            "localRotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            },
+            "localScale": {
+                "x": 3.9200000762939453,
+                "y": 0.11999999731779099,
+                "z": 3.9200000762939453
+            },
+            "prefabGuid": "",
+            "isOpenDoorFrame": false
+        },
+        {
+            "pieceType": 0,
+            "x": 7,
+            "z": 5,
+            "layer": 0,
+            "localPosition": {
+                "x": 30.0,
+                "y": -0.05999999865889549,
+                "z": 22.0
+            },
+            "localRotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            },
+            "localScale": {
+                "x": 3.9200000762939453,
+                "y": 0.11999999731779099,
+                "z": 3.9200000762939453
+            },
+            "prefabGuid": "",
+            "isOpenDoorFrame": false
+        },
+        {
+            "pieceType": 0,
+            "x": 8,
+            "z": 5,
+            "layer": 0,
+            "localPosition": {
+                "x": 34.0,
+                "y": -0.05999999865889549,
+                "z": 22.0
+            },
+            "localRotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            },
+            "localScale": {
+                "x": 3.9200000762939453,
+                "y": 0.11999999731779099,
+                "z": 3.9200000762939453
+            },
+            "prefabGuid": "",
+            "isOpenDoorFrame": false
+        },
+        {
+            "pieceType": 0,
+            "x": 0,
+            "z": 6,
+            "layer": 0,
+            "localPosition": {
+                "x": 2.0,
+                "y": -0.05999999865889549,
+                "z": 26.0
+            },
+            "localRotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            },
+            "localScale": {
+                "x": 3.9200000762939453,
+                "y": 0.11999999731779099,
+                "z": 3.9200000762939453
+            },
+            "prefabGuid": "",
+            "isOpenDoorFrame": false
+        },
+        {
+            "pieceType": 0,
+            "x": 1,
+            "z": 6,
+            "layer": 0,
+            "localPosition": {
+                "x": 6.0,
+                "y": -0.05999999865889549,
+                "z": 26.0
+            },
+            "localRotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            },
+            "localScale": {
+                "x": 3.9200000762939453,
+                "y": 0.11999999731779099,
+                "z": 3.9200000762939453
+            },
+            "prefabGuid": "",
+            "isOpenDoorFrame": false
+        },
+        {
+            "pieceType": 0,
+            "x": 2,
+            "z": 6,
+            "layer": 0,
+            "localPosition": {
+                "x": 10.0,
+                "y": -0.05999999865889549,
+                "z": 26.0
+            },
+            "localRotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            },
+            "localScale": {
+                "x": 3.9200000762939453,
+                "y": 0.11999999731779099,
+                "z": 3.9200000762939453
+            },
+            "prefabGuid": "",
+            "isOpenDoorFrame": false
+        },
+        {
+            "pieceType": 0,
+            "x": 3,
+            "z": 6,
+            "layer": 0,
+            "localPosition": {
+                "x": 14.0,
+                "y": -0.05999999865889549,
+                "z": 26.0
+            },
+            "localRotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            },
+            "localScale": {
+                "x": 3.9200000762939453,
+                "y": 0.11999999731779099,
+                "z": 3.9200000762939453
+            },
+            "prefabGuid": "",
+            "isOpenDoorFrame": false
+        },
+        {
+            "pieceType": 0,
+            "x": 4,
+            "z": 6,
+            "layer": 0,
+            "localPosition": {
+                "x": 18.0,
+                "y": -0.05999999865889549,
+                "z": 26.0
+            },
+            "localRotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            },
+            "localScale": {
+                "x": 3.9200000762939453,
+                "y": 0.11999999731779099,
+                "z": 3.9200000762939453
+            },
+            "prefabGuid": "",
+            "isOpenDoorFrame": false
+        },
+        {
+            "pieceType": 0,
+            "x": 5,
+            "z": 6,
+            "layer": 0,
+            "localPosition": {
+                "x": 22.0,
+                "y": -0.05999999865889549,
+                "z": 26.0
+            },
+            "localRotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            },
+            "localScale": {
+                "x": 3.9200000762939453,
+                "y": 0.11999999731779099,
+                "z": 3.9200000762939453
+            },
+            "prefabGuid": "",
+            "isOpenDoorFrame": false
+        },
+        {
+            "pieceType": 0,
+            "x": 6,
+            "z": 6,
+            "layer": 0,
+            "localPosition": {
+                "x": 26.0,
+                "y": -0.05999999865889549,
+                "z": 26.0
+            },
+            "localRotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            },
+            "localScale": {
+                "x": 3.9200000762939453,
+                "y": 0.11999999731779099,
+                "z": 3.9200000762939453
+            },
+            "prefabGuid": "",
+            "isOpenDoorFrame": false
+        },
+        {
+            "pieceType": 0,
+            "x": 7,
+            "z": 6,
+            "layer": 0,
+            "localPosition": {
+                "x": 30.0,
+                "y": -0.05999999865889549,
+                "z": 26.0
+            },
+            "localRotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            },
+            "localScale": {
+                "x": 3.9200000762939453,
+                "y": 0.11999999731779099,
+                "z": 3.9200000762939453
+            },
+            "prefabGuid": "",
+            "isOpenDoorFrame": false
+        },
+        {
+            "pieceType": 0,
+            "x": 8,
+            "z": 6,
+            "layer": 0,
+            "localPosition": {
+                "x": 34.0,
+                "y": -0.05999999865889549,
+                "z": 26.0
+            },
+            "localRotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            },
+            "localScale": {
+                "x": 3.9200000762939453,
+                "y": 0.11999999731779099,
+                "z": 3.9200000762939453
+            },
+            "prefabGuid": "",
+            "isOpenDoorFrame": false
+        },
+        {
+            "pieceType": 0,
+            "x": 0,
+            "z": 7,
+            "layer": 0,
+            "localPosition": {
+                "x": 2.0,
+                "y": -0.05999999865889549,
+                "z": 30.0
+            },
+            "localRotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            },
+            "localScale": {
+                "x": 3.9200000762939453,
+                "y": 0.11999999731779099,
+                "z": 3.9200000762939453
+            },
+            "prefabGuid": "",
+            "isOpenDoorFrame": false
+        },
+        {
+            "pieceType": 0,
+            "x": 1,
+            "z": 7,
+            "layer": 0,
+            "localPosition": {
+                "x": 6.0,
+                "y": -0.05999999865889549,
+                "z": 30.0
+            },
+            "localRotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            },
+            "localScale": {
+                "x": 3.9200000762939453,
+                "y": 0.11999999731779099,
+                "z": 3.9200000762939453
+            },
+            "prefabGuid": "",
+            "isOpenDoorFrame": false
+        },
+        {
+            "pieceType": 0,
+            "x": 2,
+            "z": 7,
+            "layer": 0,
+            "localPosition": {
+                "x": 10.0,
+                "y": -0.05999999865889549,
+                "z": 30.0
+            },
+            "localRotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            },
+            "localScale": {
+                "x": 3.9200000762939453,
+                "y": 0.11999999731779099,
+                "z": 3.9200000762939453
+            },
+            "prefabGuid": "",
+            "isOpenDoorFrame": false
+        },
+        {
+            "pieceType": 0,
+            "x": 3,
+            "z": 7,
+            "layer": 0,
+            "localPosition": {
+                "x": 14.0,
+                "y": -0.05999999865889549,
+                "z": 30.0
+            },
+            "localRotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            },
+            "localScale": {
+                "x": 3.9200000762939453,
+                "y": 0.11999999731779099,
+                "z": 3.9200000762939453
+            },
+            "prefabGuid": "",
+            "isOpenDoorFrame": false
+        },
+        {
+            "pieceType": 0,
+            "x": 4,
+            "z": 7,
+            "layer": 0,
+            "localPosition": {
+                "x": 18.0,
+                "y": -0.05999999865889549,
+                "z": 30.0
+            },
+            "localRotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            },
+            "localScale": {
+                "x": 3.9200000762939453,
+                "y": 0.11999999731779099,
+                "z": 3.9200000762939453
+            },
+            "prefabGuid": "",
+            "isOpenDoorFrame": false
+        },
+        {
+            "pieceType": 0,
+            "x": 5,
+            "z": 7,
+            "layer": 0,
+            "localPosition": {
+                "x": 22.0,
+                "y": -0.05999999865889549,
+                "z": 30.0
+            },
+            "localRotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            },
+            "localScale": {
+                "x": 3.9200000762939453,
+                "y": 0.11999999731779099,
+                "z": 3.9200000762939453
+            },
+            "prefabGuid": "",
+            "isOpenDoorFrame": false
+        },
+        {
+            "pieceType": 0,
+            "x": 6,
+            "z": 7,
+            "layer": 0,
+            "localPosition": {
+                "x": 26.0,
+                "y": -0.05999999865889549,
+                "z": 30.0
+            },
+            "localRotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            },
+            "localScale": {
+                "x": 3.9200000762939453,
+                "y": 0.11999999731779099,
+                "z": 3.9200000762939453
+            },
+            "prefabGuid": "",
+            "isOpenDoorFrame": false
+        },
+        {
+            "pieceType": 0,
+            "x": 7,
+            "z": 7,
+            "layer": 0,
+            "localPosition": {
+                "x": 30.0,
+                "y": -0.05999999865889549,
+                "z": 30.0
+            },
+            "localRotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            },
+            "localScale": {
+                "x": 3.9200000762939453,
+                "y": 0.11999999731779099,
+                "z": 3.9200000762939453
+            },
+            "prefabGuid": "",
+            "isOpenDoorFrame": false
+        },
+        {
+            "pieceType": 0,
+            "x": 8,
+            "z": 7,
+            "layer": 0,
+            "localPosition": {
+                "x": 34.0,
+                "y": -0.05999999865889549,
+                "z": 30.0
+            },
+            "localRotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            },
+            "localScale": {
+                "x": 3.9200000762939453,
+                "y": 0.11999999731779099,
+                "z": 3.9200000762939453
+            },
+            "prefabGuid": "",
+            "isOpenDoorFrame": false
+        },
+        {
+            "pieceType": 0,
+            "x": 0,
+            "z": 8,
+            "layer": 0,
+            "localPosition": {
+                "x": 2.0,
+                "y": -0.05999999865889549,
+                "z": 34.0
+            },
+            "localRotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            },
+            "localScale": {
+                "x": 3.9200000762939453,
+                "y": 0.11999999731779099,
+                "z": 3.9200000762939453
+            },
+            "prefabGuid": "",
+            "isOpenDoorFrame": false
+        },
+        {
+            "pieceType": 0,
+            "x": 1,
+            "z": 8,
+            "layer": 0,
+            "localPosition": {
+                "x": 6.0,
+                "y": -0.05999999865889549,
+                "z": 34.0
+            },
+            "localRotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            },
+            "localScale": {
+                "x": 3.9200000762939453,
+                "y": 0.11999999731779099,
+                "z": 3.9200000762939453
+            },
+            "prefabGuid": "",
+            "isOpenDoorFrame": false
+        },
+        {
+            "pieceType": 0,
+            "x": 2,
+            "z": 8,
+            "layer": 0,
+            "localPosition": {
+                "x": 10.0,
+                "y": -0.05999999865889549,
+                "z": 34.0
+            },
+            "localRotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            },
+            "localScale": {
+                "x": 3.9200000762939453,
+                "y": 0.11999999731779099,
+                "z": 3.9200000762939453
+            },
+            "prefabGuid": "",
+            "isOpenDoorFrame": false
+        },
+        {
+            "pieceType": 0,
+            "x": 3,
+            "z": 8,
+            "layer": 0,
+            "localPosition": {
+                "x": 14.0,
+                "y": -0.05999999865889549,
+                "z": 34.0
+            },
+            "localRotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            },
+            "localScale": {
+                "x": 3.9200000762939453,
+                "y": 0.11999999731779099,
+                "z": 3.9200000762939453
+            },
+            "prefabGuid": "",
+            "isOpenDoorFrame": false
+        },
+        {
+            "pieceType": 0,
+            "x": 4,
+            "z": 8,
+            "layer": 0,
+            "localPosition": {
+                "x": 18.0,
+                "y": -0.05999999865889549,
+                "z": 34.0
+            },
+            "localRotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            },
+            "localScale": {
+                "x": 3.9200000762939453,
+                "y": 0.11999999731779099,
+                "z": 3.9200000762939453
+            },
+            "prefabGuid": "",
+            "isOpenDoorFrame": false
+        },
+        {
+            "pieceType": 0,
+            "x": 5,
+            "z": 8,
+            "layer": 0,
+            "localPosition": {
+                "x": 22.0,
+                "y": -0.05999999865889549,
+                "z": 34.0
+            },
+            "localRotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            },
+            "localScale": {
+                "x": 3.9200000762939453,
+                "y": 0.11999999731779099,
+                "z": 3.9200000762939453
+            },
+            "prefabGuid": "",
+            "isOpenDoorFrame": false
+        },
+        {
+            "pieceType": 0,
+            "x": 6,
+            "z": 8,
+            "layer": 0,
+            "localPosition": {
+                "x": 26.0,
+                "y": -0.05999999865889549,
+                "z": 34.0
+            },
+            "localRotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            },
+            "localScale": {
+                "x": 3.9200000762939453,
+                "y": 0.11999999731779099,
+                "z": 3.9200000762939453
+            },
+            "prefabGuid": "",
+            "isOpenDoorFrame": false
+        },
+        {
+            "pieceType": 0,
+            "x": 7,
+            "z": 8,
+            "layer": 0,
+            "localPosition": {
+                "x": 30.0,
+                "y": -0.05999999865889549,
+                "z": 34.0
+            },
+            "localRotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            },
+            "localScale": {
+                "x": 3.9200000762939453,
+                "y": 0.11999999731779099,
+                "z": 3.9200000762939453
+            },
+            "prefabGuid": "",
+            "isOpenDoorFrame": false
+        },
+        {
+            "pieceType": 0,
+            "x": 8,
+            "z": 8,
+            "layer": 0,
+            "localPosition": {
+                "x": 34.0,
+                "y": -0.05999999865889549,
+                "z": 34.0
+            },
+            "localRotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            },
+            "localScale": {
+                "x": 3.9200000762939453,
+                "y": 0.11999999731779099,
+                "z": 3.9200000762939453
+            },
+            "prefabGuid": "",
+            "isOpenDoorFrame": false
+        },
+        {
+            "pieceType": 0,
+            "x": 1,
+            "z": 7,
+            "layer": 2,
+            "localPosition": {
+                "x": 6.0,
+                "y": 8.199999809265137,
+                "z": 30.0
+            },
+            "localRotation": {
+                "x": 0.0,
+                "y": 0.7071068286895752,
+                "z": 0.0,
+                "w": 0.7071068286895752
+            },
+            "localScale": {
+                "x": 2.0,
+                "y": 1.0,
+                "z": 2.0
+            },
+            "prefabGuid": "3adf6620f4b2c51438cef3394bf49e9d",
+            "isOpenDoorFrame": false
+        },
+        {
+            "pieceType": 0,
+            "x": 1,
+            "z": 6,
+            "layer": 2,
+            "localPosition": {
+                "x": 6.0,
+                "y": 8.199999809265137,
+                "z": 26.0
+            },
+            "localRotation": {
+                "x": 0.0,
+                "y": 0.7071068286895752,
+                "z": 0.0,
+                "w": 0.7071068286895752
+            },
+            "localScale": {
+                "x": 2.0,
+                "y": 1.0,
+                "z": 2.0
+            },
+            "prefabGuid": "3adf6620f4b2c51438cef3394bf49e9d",
+            "isOpenDoorFrame": false
+        },
+        {
+            "pieceType": 0,
+            "x": 2,
+            "z": 6,
+            "layer": 2,
+            "localPosition": {
+                "x": 10.0,
+                "y": 8.199999809265137,
+                "z": 26.0
+            },
+            "localRotation": {
+                "x": 0.0,
+                "y": 0.7071068286895752,
+                "z": 0.0,
+                "w": 0.7071068286895752
+            },
+            "localScale": {
+                "x": 2.0,
+                "y": 1.0,
+                "z": 2.0
+            },
+            "prefabGuid": "3adf6620f4b2c51438cef3394bf49e9d",
+            "isOpenDoorFrame": false
+        },
+        {
+            "pieceType": 0,
+            "x": 2,
+            "z": 7,
+            "layer": 2,
+            "localPosition": {
+                "x": 10.0,
+                "y": 8.199999809265137,
+                "z": 30.0
+            },
+            "localRotation": {
+                "x": 0.0,
+                "y": 0.7071068286895752,
+                "z": 0.0,
+                "w": 0.7071068286895752
+            },
+            "localScale": {
+                "x": 2.0,
+                "y": 1.0,
+                "z": 2.0
+            },
+            "prefabGuid": "3adf6620f4b2c51438cef3394bf49e9d",
+            "isOpenDoorFrame": false
+        },
+        {
+            "pieceType": 0,
+            "x": 2,
+            "z": 5,
+            "layer": 2,
+            "localPosition": {
+                "x": 10.0,
+                "y": 8.199999809265137,
+                "z": 22.0
+            },
+            "localRotation": {
+                "x": 0.0,
+                "y": 0.7071068286895752,
+                "z": 0.0,
+                "w": 0.7071068286895752
+            },
+            "localScale": {
+                "x": 2.0,
+                "y": 1.0,
+                "z": 2.0
+            },
+            "prefabGuid": "3adf6620f4b2c51438cef3394bf49e9d",
+            "isOpenDoorFrame": false
+        },
+        {
+            "pieceType": 0,
+            "x": 1,
+            "z": 5,
+            "layer": 2,
+            "localPosition": {
+                "x": 6.0,
+                "y": 8.199999809265137,
+                "z": 22.0
+            },
+            "localRotation": {
+                "x": 0.0,
+                "y": 0.7071068286895752,
+                "z": 0.0,
+                "w": 0.7071068286895752
+            },
+            "localScale": {
+                "x": 2.0,
+                "y": 1.0,
+                "z": 2.0
+            },
+            "prefabGuid": "3adf6620f4b2c51438cef3394bf49e9d",
+            "isOpenDoorFrame": false
+        },
+        {
+            "pieceType": 0,
+            "x": 1,
+            "z": 4,
+            "layer": 2,
+            "localPosition": {
+                "x": 6.0,
+                "y": 8.199999809265137,
+                "z": 18.0
+            },
+            "localRotation": {
+                "x": 0.0,
+                "y": 0.7071068286895752,
+                "z": 0.0,
+                "w": 0.7071068286895752
+            },
+            "localScale": {
+                "x": 2.0,
+                "y": 1.0,
+                "z": 2.0
+            },
+            "prefabGuid": "3adf6620f4b2c51438cef3394bf49e9d",
+            "isOpenDoorFrame": false
+        },
+        {
+            "pieceType": 0,
+            "x": 1,
+            "z": 3,
+            "layer": 2,
+            "localPosition": {
+                "x": 6.0,
+                "y": 8.199999809265137,
+                "z": 14.0
+            },
+            "localRotation": {
+                "x": 0.0,
+                "y": 0.7071068286895752,
+                "z": 0.0,
+                "w": 0.7071068286895752
+            },
+            "localScale": {
+                "x": 2.0,
+                "y": 1.0,
+                "z": 2.0
+            },
+            "prefabGuid": "3adf6620f4b2c51438cef3394bf49e9d",
+            "isOpenDoorFrame": false
+        },
+        {
+            "pieceType": 0,
+            "x": 1,
+            "z": 2,
+            "layer": 2,
+            "localPosition": {
+                "x": 6.0,
+                "y": 8.199999809265137,
+                "z": 10.0
+            },
+            "localRotation": {
+                "x": 0.0,
+                "y": 0.7071068286895752,
+                "z": 0.0,
+                "w": 0.7071068286895752
+            },
+            "localScale": {
+                "x": 2.0,
+                "y": 1.0,
+                "z": 2.0
+            },
+            "prefabGuid": "3adf6620f4b2c51438cef3394bf49e9d",
+            "isOpenDoorFrame": false
+        },
+        {
+            "pieceType": 0,
+            "x": 1,
+            "z": 1,
+            "layer": 2,
+            "localPosition": {
+                "x": 6.0,
+                "y": 8.199999809265137,
+                "z": 6.0
+            },
+            "localRotation": {
+                "x": 0.0,
+                "y": 0.7071068286895752,
+                "z": 0.0,
+                "w": 0.7071068286895752
+            },
+            "localScale": {
+                "x": 2.0,
+                "y": 1.0,
+                "z": 2.0
+            },
+            "prefabGuid": "3adf6620f4b2c51438cef3394bf49e9d",
+            "isOpenDoorFrame": false
+        },
+        {
+            "pieceType": 0,
+            "x": 2,
+            "z": 1,
+            "layer": 2,
+            "localPosition": {
+                "x": 10.0,
+                "y": 8.199999809265137,
+                "z": 6.0
+            },
+            "localRotation": {
+                "x": 0.0,
+                "y": 0.7071068286895752,
+                "z": 0.0,
+                "w": 0.7071068286895752
+            },
+            "localScale": {
+                "x": 2.0,
+                "y": 1.0,
+                "z": 2.0
+            },
+            "prefabGuid": "3adf6620f4b2c51438cef3394bf49e9d",
+            "isOpenDoorFrame": false
+        },
+        {
+            "pieceType": 0,
+            "x": 2,
+            "z": 2,
+            "layer": 2,
+            "localPosition": {
+                "x": 10.0,
+                "y": 8.199999809265137,
+                "z": 10.0
+            },
+            "localRotation": {
+                "x": 0.0,
+                "y": 0.7071068286895752,
+                "z": 0.0,
+                "w": 0.7071068286895752
+            },
+            "localScale": {
+                "x": 2.0,
+                "y": 1.0,
+                "z": 2.0
+            },
+            "prefabGuid": "3adf6620f4b2c51438cef3394bf49e9d",
+            "isOpenDoorFrame": false
+        },
+        {
+            "pieceType": 0,
+            "x": 2,
+            "z": 3,
+            "layer": 2,
+            "localPosition": {
+                "x": 10.0,
+                "y": 8.199999809265137,
+                "z": 14.0
+            },
+            "localRotation": {
+                "x": 0.0,
+                "y": 0.7071068286895752,
+                "z": 0.0,
+                "w": 0.7071068286895752
+            },
+            "localScale": {
+                "x": 2.0,
+                "y": 1.0,
+                "z": 2.0
+            },
+            "prefabGuid": "3adf6620f4b2c51438cef3394bf49e9d",
+            "isOpenDoorFrame": false
+        },
+        {
+            "pieceType": 0,
+            "x": 2,
+            "z": 4,
+            "layer": 2,
+            "localPosition": {
+                "x": 10.0,
+                "y": 8.199999809265137,
+                "z": 18.0
+            },
+            "localRotation": {
+                "x": 0.0,
+                "y": 0.7071068286895752,
+                "z": 0.0,
+                "w": 0.7071068286895752
+            },
+            "localScale": {
+                "x": 2.0,
+                "y": 1.0,
+                "z": 2.0
+            },
+            "prefabGuid": "3adf6620f4b2c51438cef3394bf49e9d",
+            "isOpenDoorFrame": false
+        },
+        {
+            "pieceType": 0,
+            "x": 3,
+            "z": 6,
+            "layer": 2,
+            "localPosition": {
+                "x": 14.0,
+                "y": 8.199999809265137,
+                "z": 26.0
+            },
+            "localRotation": {
+                "x": 0.0,
+                "y": 0.7071068286895752,
+                "z": 0.0,
+                "w": 0.7071068286895752
+            },
+            "localScale": {
+                "x": 2.0,
+                "y": 1.0,
+                "z": 2.0
+            },
+            "prefabGuid": "3adf6620f4b2c51438cef3394bf49e9d",
+            "isOpenDoorFrame": false
+        },
+        {
+            "pieceType": 0,
+            "x": 3,
+            "z": 7,
+            "layer": 2,
+            "localPosition": {
+                "x": 14.0,
+                "y": 8.199999809265137,
+                "z": 30.0
+            },
+            "localRotation": {
+                "x": 0.0,
+                "y": 0.7071068286895752,
+                "z": 0.0,
+                "w": 0.7071068286895752
+            },
+            "localScale": {
+                "x": 2.0,
+                "y": 1.0,
+                "z": 2.0
+            },
+            "prefabGuid": "3adf6620f4b2c51438cef3394bf49e9d",
+            "isOpenDoorFrame": false
+        },
+        {
+            "pieceType": 0,
+            "x": 3,
+            "z": 5,
+            "layer": 2,
+            "localPosition": {
+                "x": 14.0,
+                "y": 8.199999809265137,
+                "z": 22.0
+            },
+            "localRotation": {
+                "x": 0.0,
+                "y": 0.7071068286895752,
+                "z": 0.0,
+                "w": 0.7071068286895752
+            },
+            "localScale": {
+                "x": 2.0,
+                "y": 1.0,
+                "z": 2.0
+            },
+            "prefabGuid": "3adf6620f4b2c51438cef3394bf49e9d",
+            "isOpenDoorFrame": false
+        },
+        {
+            "pieceType": 0,
+            "x": 3,
+            "z": 4,
+            "layer": 2,
+            "localPosition": {
+                "x": 14.0,
+                "y": 8.199999809265137,
+                "z": 18.0
+            },
+            "localRotation": {
+                "x": 0.0,
+                "y": 0.7071068286895752,
+                "z": 0.0,
+                "w": 0.7071068286895752
+            },
+            "localScale": {
+                "x": 2.0,
+                "y": 1.0,
+                "z": 2.0
+            },
+            "prefabGuid": "3adf6620f4b2c51438cef3394bf49e9d",
+            "isOpenDoorFrame": false
+        },
+        {
+            "pieceType": 0,
+            "x": 3,
+            "z": 3,
+            "layer": 2,
+            "localPosition": {
+                "x": 14.0,
+                "y": 8.199999809265137,
+                "z": 14.0
+            },
+            "localRotation": {
+                "x": 0.0,
+                "y": 0.7071068286895752,
+                "z": 0.0,
+                "w": 0.7071068286895752
+            },
+            "localScale": {
+                "x": 2.0,
+                "y": 1.0,
+                "z": 2.0
+            },
+            "prefabGuid": "3adf6620f4b2c51438cef3394bf49e9d",
+            "isOpenDoorFrame": false
+        },
+        {
+            "pieceType": 0,
+            "x": 3,
+            "z": 2,
+            "layer": 2,
+            "localPosition": {
+                "x": 14.0,
+                "y": 8.199999809265137,
+                "z": 10.0
+            },
+            "localRotation": {
+                "x": 0.0,
+                "y": 0.7071068286895752,
+                "z": 0.0,
+                "w": 0.7071068286895752
+            },
+            "localScale": {
+                "x": 2.0,
+                "y": 1.0,
+                "z": 2.0
+            },
+            "prefabGuid": "3adf6620f4b2c51438cef3394bf49e9d",
+            "isOpenDoorFrame": false
+        },
+        {
+            "pieceType": 0,
+            "x": 3,
+            "z": 1,
+            "layer": 2,
+            "localPosition": {
+                "x": 14.0,
+                "y": 8.199999809265137,
+                "z": 6.0
+            },
+            "localRotation": {
+                "x": 0.0,
+                "y": 0.7071068286895752,
+                "z": 0.0,
+                "w": 0.7071068286895752
+            },
+            "localScale": {
+                "x": 2.0,
+                "y": 1.0,
+                "z": 2.0
+            },
+            "prefabGuid": "3adf6620f4b2c51438cef3394bf49e9d",
+            "isOpenDoorFrame": false
+        },
+        {
+            "pieceType": 0,
+            "x": 4,
+            "z": 1,
+            "layer": 2,
+            "localPosition": {
+                "x": 18.0,
+                "y": 8.199999809265137,
+                "z": 6.0
+            },
+            "localRotation": {
+                "x": 0.0,
+                "y": 0.7071068286895752,
+                "z": 0.0,
+                "w": 0.7071068286895752
+            },
+            "localScale": {
+                "x": 2.0,
+                "y": 1.0,
+                "z": 2.0
+            },
+            "prefabGuid": "3adf6620f4b2c51438cef3394bf49e9d",
+            "isOpenDoorFrame": false
+        },
+        {
+            "pieceType": 0,
+            "x": 4,
+            "z": 2,
+            "layer": 2,
+            "localPosition": {
+                "x": 18.0,
+                "y": 8.199999809265137,
+                "z": 10.0
+            },
+            "localRotation": {
+                "x": 0.0,
+                "y": 0.7071068286895752,
+                "z": 0.0,
+                "w": 0.7071068286895752
+            },
+            "localScale": {
+                "x": 2.0,
+                "y": 1.0,
+                "z": 2.0
+            },
+            "prefabGuid": "3adf6620f4b2c51438cef3394bf49e9d",
+            "isOpenDoorFrame": false
+        },
+        {
+            "pieceType": 0,
+            "x": 4,
+            "z": 3,
+            "layer": 2,
+            "localPosition": {
+                "x": 18.0,
+                "y": 8.199999809265137,
+                "z": 14.0
+            },
+            "localRotation": {
+                "x": 0.0,
+                "y": 0.7071068286895752,
+                "z": 0.0,
+                "w": 0.7071068286895752
+            },
+            "localScale": {
+                "x": 2.0,
+                "y": 1.0,
+                "z": 2.0
+            },
+            "prefabGuid": "3adf6620f4b2c51438cef3394bf49e9d",
+            "isOpenDoorFrame": false
+        },
+        {
+            "pieceType": 0,
+            "x": 4,
+            "z": 4,
+            "layer": 2,
+            "localPosition": {
+                "x": 18.0,
+                "y": 8.199999809265137,
+                "z": 18.0
+            },
+            "localRotation": {
+                "x": 0.0,
+                "y": 0.7071068286895752,
+                "z": 0.0,
+                "w": 0.7071068286895752
+            },
+            "localScale": {
+                "x": 2.0,
+                "y": 1.0,
+                "z": 2.0
+            },
+            "prefabGuid": "3adf6620f4b2c51438cef3394bf49e9d",
+            "isOpenDoorFrame": false
+        },
+        {
+            "pieceType": 0,
+            "x": 4,
+            "z": 5,
+            "layer": 2,
+            "localPosition": {
+                "x": 18.0,
+                "y": 8.199999809265137,
+                "z": 22.0
+            },
+            "localRotation": {
+                "x": 0.0,
+                "y": 0.7071068286895752,
+                "z": 0.0,
+                "w": 0.7071068286895752
+            },
+            "localScale": {
+                "x": 2.0,
+                "y": 1.0,
+                "z": 2.0
+            },
+            "prefabGuid": "3adf6620f4b2c51438cef3394bf49e9d",
+            "isOpenDoorFrame": false
+        },
+        {
+            "pieceType": 0,
+            "x": 4,
+            "z": 6,
+            "layer": 2,
+            "localPosition": {
+                "x": 18.0,
+                "y": 8.199999809265137,
+                "z": 26.0
+            },
+            "localRotation": {
+                "x": 0.0,
+                "y": 0.7071068286895752,
+                "z": 0.0,
+                "w": 0.7071068286895752
+            },
+            "localScale": {
+                "x": 2.0,
+                "y": 1.0,
+                "z": 2.0
+            },
+            "prefabGuid": "3adf6620f4b2c51438cef3394bf49e9d",
+            "isOpenDoorFrame": false
+        },
+        {
+            "pieceType": 0,
+            "x": 4,
+            "z": 7,
+            "layer": 2,
+            "localPosition": {
+                "x": 18.0,
+                "y": 8.199999809265137,
+                "z": 30.0
+            },
+            "localRotation": {
+                "x": 0.0,
+                "y": 0.7071068286895752,
+                "z": 0.0,
+                "w": 0.7071068286895752
+            },
+            "localScale": {
+                "x": 2.0,
+                "y": 1.0,
+                "z": 2.0
+            },
+            "prefabGuid": "3adf6620f4b2c51438cef3394bf49e9d",
+            "isOpenDoorFrame": false
+        },
+        {
+            "pieceType": 0,
+            "x": 5,
+            "z": 7,
+            "layer": 2,
+            "localPosition": {
+                "x": 22.0,
+                "y": 8.199999809265137,
+                "z": 30.0
+            },
+            "localRotation": {
+                "x": 0.0,
+                "y": 0.7071068286895752,
+                "z": 0.0,
+                "w": 0.7071068286895752
+            },
+            "localScale": {
+                "x": 2.0,
+                "y": 1.0,
+                "z": 2.0
+            },
+            "prefabGuid": "3adf6620f4b2c51438cef3394bf49e9d",
+            "isOpenDoorFrame": false
+        },
+        {
+            "pieceType": 0,
+            "x": 5,
+            "z": 6,
+            "layer": 2,
+            "localPosition": {
+                "x": 22.0,
+                "y": 8.199999809265137,
+                "z": 26.0
+            },
+            "localRotation": {
+                "x": 0.0,
+                "y": 0.7071068286895752,
+                "z": 0.0,
+                "w": 0.7071068286895752
+            },
+            "localScale": {
+                "x": 2.0,
+                "y": 1.0,
+                "z": 2.0
+            },
+            "prefabGuid": "3adf6620f4b2c51438cef3394bf49e9d",
+            "isOpenDoorFrame": false
+        },
+        {
+            "pieceType": 0,
+            "x": 5,
+            "z": 5,
+            "layer": 2,
+            "localPosition": {
+                "x": 22.0,
+                "y": 8.199999809265137,
+                "z": 22.0
+            },
+            "localRotation": {
+                "x": 0.0,
+                "y": 0.7071068286895752,
+                "z": 0.0,
+                "w": 0.7071068286895752
+            },
+            "localScale": {
+                "x": 2.0,
+                "y": 1.0,
+                "z": 2.0
+            },
+            "prefabGuid": "3adf6620f4b2c51438cef3394bf49e9d",
+            "isOpenDoorFrame": false
+        },
+        {
+            "pieceType": 0,
+            "x": 5,
+            "z": 4,
+            "layer": 2,
+            "localPosition": {
+                "x": 22.0,
+                "y": 8.199999809265137,
+                "z": 18.0
+            },
+            "localRotation": {
+                "x": 0.0,
+                "y": 0.7071068286895752,
+                "z": 0.0,
+                "w": 0.7071068286895752
+            },
+            "localScale": {
+                "x": 2.0,
+                "y": 1.0,
+                "z": 2.0
+            },
+            "prefabGuid": "3adf6620f4b2c51438cef3394bf49e9d",
+            "isOpenDoorFrame": false
+        },
+        {
+            "pieceType": 0,
+            "x": 5,
+            "z": 3,
+            "layer": 2,
+            "localPosition": {
+                "x": 22.0,
+                "y": 8.199999809265137,
+                "z": 14.0
+            },
+            "localRotation": {
+                "x": 0.0,
+                "y": 0.7071068286895752,
+                "z": 0.0,
+                "w": 0.7071068286895752
+            },
+            "localScale": {
+                "x": 2.0,
+                "y": 1.0,
+                "z": 2.0
+            },
+            "prefabGuid": "3adf6620f4b2c51438cef3394bf49e9d",
+            "isOpenDoorFrame": false
+        },
+        {
+            "pieceType": 0,
+            "x": 5,
+            "z": 2,
+            "layer": 2,
+            "localPosition": {
+                "x": 22.0,
+                "y": 8.199999809265137,
+                "z": 10.0
+            },
+            "localRotation": {
+                "x": 0.0,
+                "y": 0.7071068286895752,
+                "z": 0.0,
+                "w": 0.7071068286895752
+            },
+            "localScale": {
+                "x": 2.0,
+                "y": 1.0,
+                "z": 2.0
+            },
+            "prefabGuid": "3adf6620f4b2c51438cef3394bf49e9d",
+            "isOpenDoorFrame": false
+        },
+        {
+            "pieceType": 0,
+            "x": 5,
+            "z": 1,
+            "layer": 2,
+            "localPosition": {
+                "x": 22.0,
+                "y": 8.199999809265137,
+                "z": 6.0
+            },
+            "localRotation": {
+                "x": 0.0,
+                "y": 0.7071068286895752,
+                "z": 0.0,
+                "w": 0.7071068286895752
+            },
+            "localScale": {
+                "x": 2.0,
+                "y": 1.0,
+                "z": 2.0
+            },
+            "prefabGuid": "3adf6620f4b2c51438cef3394bf49e9d",
+            "isOpenDoorFrame": false
+        },
+        {
+            "pieceType": 0,
+            "x": 6,
+            "z": 1,
+            "layer": 2,
+            "localPosition": {
+                "x": 26.0,
+                "y": 8.199999809265137,
+                "z": 6.0
+            },
+            "localRotation": {
+                "x": 0.0,
+                "y": 0.7071068286895752,
+                "z": 0.0,
+                "w": 0.7071068286895752
+            },
+            "localScale": {
+                "x": 2.0,
+                "y": 1.0,
+                "z": 2.0
+            },
+            "prefabGuid": "3adf6620f4b2c51438cef3394bf49e9d",
+            "isOpenDoorFrame": false
+        },
+        {
+            "pieceType": 0,
+            "x": 6,
+            "z": 2,
+            "layer": 2,
+            "localPosition": {
+                "x": 26.0,
+                "y": 8.199999809265137,
+                "z": 10.0
+            },
+            "localRotation": {
+                "x": 0.0,
+                "y": 0.7071068286895752,
+                "z": 0.0,
+                "w": 0.7071068286895752
+            },
+            "localScale": {
+                "x": 2.0,
+                "y": 1.0,
+                "z": 2.0
+            },
+            "prefabGuid": "3adf6620f4b2c51438cef3394bf49e9d",
+            "isOpenDoorFrame": false
+        },
+        {
+            "pieceType": 0,
+            "x": 6,
+            "z": 3,
+            "layer": 2,
+            "localPosition": {
+                "x": 26.0,
+                "y": 8.199999809265137,
+                "z": 14.0
+            },
+            "localRotation": {
+                "x": 0.0,
+                "y": 0.7071068286895752,
+                "z": 0.0,
+                "w": 0.7071068286895752
+            },
+            "localScale": {
+                "x": 2.0,
+                "y": 1.0,
+                "z": 2.0
+            },
+            "prefabGuid": "3adf6620f4b2c51438cef3394bf49e9d",
+            "isOpenDoorFrame": false
+        },
+        {
+            "pieceType": 0,
+            "x": 6,
+            "z": 4,
+            "layer": 2,
+            "localPosition": {
+                "x": 26.0,
+                "y": 8.199999809265137,
+                "z": 18.0
+            },
+            "localRotation": {
+                "x": 0.0,
+                "y": 0.7071068286895752,
+                "z": 0.0,
+                "w": 0.7071068286895752
+            },
+            "localScale": {
+                "x": 2.0,
+                "y": 1.0,
+                "z": 2.0
+            },
+            "prefabGuid": "3adf6620f4b2c51438cef3394bf49e9d",
+            "isOpenDoorFrame": false
+        },
+        {
+            "pieceType": 0,
+            "x": 6,
+            "z": 5,
+            "layer": 2,
+            "localPosition": {
+                "x": 26.0,
+                "y": 8.199999809265137,
+                "z": 22.0
+            },
+            "localRotation": {
+                "x": 0.0,
+                "y": 0.7071068286895752,
+                "z": 0.0,
+                "w": 0.7071068286895752
+            },
+            "localScale": {
+                "x": 2.0,
+                "y": 1.0,
+                "z": 2.0
+            },
+            "prefabGuid": "3adf6620f4b2c51438cef3394bf49e9d",
+            "isOpenDoorFrame": false
+        },
+        {
+            "pieceType": 0,
+            "x": 6,
+            "z": 6,
+            "layer": 2,
+            "localPosition": {
+                "x": 26.0,
+                "y": 8.199999809265137,
+                "z": 26.0
+            },
+            "localRotation": {
+                "x": 0.0,
+                "y": 0.7071068286895752,
+                "z": 0.0,
+                "w": 0.7071068286895752
+            },
+            "localScale": {
+                "x": 2.0,
+                "y": 1.0,
+                "z": 2.0
+            },
+            "prefabGuid": "3adf6620f4b2c51438cef3394bf49e9d",
+            "isOpenDoorFrame": false
+        },
+        {
+            "pieceType": 0,
+            "x": 6,
+            "z": 7,
+            "layer": 2,
+            "localPosition": {
+                "x": 26.0,
+                "y": 8.199999809265137,
+                "z": 30.0
+            },
+            "localRotation": {
+                "x": 0.0,
+                "y": 0.7071068286895752,
+                "z": 0.0,
+                "w": 0.7071068286895752
+            },
+            "localScale": {
+                "x": 2.0,
+                "y": 1.0,
+                "z": 2.0
+            },
+            "prefabGuid": "3adf6620f4b2c51438cef3394bf49e9d",
+            "isOpenDoorFrame": false
+        },
+        {
+            "pieceType": 0,
+            "x": 7,
+            "z": 7,
+            "layer": 2,
+            "localPosition": {
+                "x": 30.0,
+                "y": 8.199999809265137,
+                "z": 30.0
+            },
+            "localRotation": {
+                "x": 0.0,
+                "y": 0.7071068286895752,
+                "z": 0.0,
+                "w": 0.7071068286895752
+            },
+            "localScale": {
+                "x": 2.0,
+                "y": 1.0,
+                "z": 2.0
+            },
+            "prefabGuid": "3adf6620f4b2c51438cef3394bf49e9d",
+            "isOpenDoorFrame": false
+        },
+        {
+            "pieceType": 0,
+            "x": 7,
+            "z": 6,
+            "layer": 2,
+            "localPosition": {
+                "x": 30.0,
+                "y": 8.199999809265137,
+                "z": 26.0
+            },
+            "localRotation": {
+                "x": 0.0,
+                "y": 0.7071068286895752,
+                "z": 0.0,
+                "w": 0.7071068286895752
+            },
+            "localScale": {
+                "x": 2.0,
+                "y": 1.0,
+                "z": 2.0
+            },
+            "prefabGuid": "3adf6620f4b2c51438cef3394bf49e9d",
+            "isOpenDoorFrame": false
+        },
+        {
+            "pieceType": 0,
+            "x": 7,
+            "z": 5,
+            "layer": 2,
+            "localPosition": {
+                "x": 30.0,
+                "y": 8.199999809265137,
+                "z": 22.0
+            },
+            "localRotation": {
+                "x": 0.0,
+                "y": 0.7071068286895752,
+                "z": 0.0,
+                "w": 0.7071068286895752
+            },
+            "localScale": {
+                "x": 2.0,
+                "y": 1.0,
+                "z": 2.0
+            },
+            "prefabGuid": "3adf6620f4b2c51438cef3394bf49e9d",
+            "isOpenDoorFrame": false
+        },
+        {
+            "pieceType": 0,
+            "x": 7,
+            "z": 4,
+            "layer": 2,
+            "localPosition": {
+                "x": 30.0,
+                "y": 8.199999809265137,
+                "z": 18.0
+            },
+            "localRotation": {
+                "x": 0.0,
+                "y": 0.7071068286895752,
+                "z": 0.0,
+                "w": 0.7071068286895752
+            },
+            "localScale": {
+                "x": 2.0,
+                "y": 1.0,
+                "z": 2.0
+            },
+            "prefabGuid": "3adf6620f4b2c51438cef3394bf49e9d",
+            "isOpenDoorFrame": false
+        },
+        {
+            "pieceType": 0,
+            "x": 7,
+            "z": 3,
+            "layer": 2,
+            "localPosition": {
+                "x": 30.0,
+                "y": 8.199999809265137,
+                "z": 14.0
+            },
+            "localRotation": {
+                "x": 0.0,
+                "y": 0.7071068286895752,
+                "z": 0.0,
+                "w": 0.7071068286895752
+            },
+            "localScale": {
+                "x": 2.0,
+                "y": 1.0,
+                "z": 2.0
+            },
+            "prefabGuid": "3adf6620f4b2c51438cef3394bf49e9d",
+            "isOpenDoorFrame": false
+        },
+        {
+            "pieceType": 0,
+            "x": 7,
+            "z": 1,
+            "layer": 2,
+            "localPosition": {
+                "x": 30.0,
+                "y": 8.199999809265137,
+                "z": 6.0
+            },
+            "localRotation": {
+                "x": 0.0,
+                "y": 0.7071068286895752,
+                "z": 0.0,
+                "w": 0.7071068286895752
+            },
+            "localScale": {
+                "x": 2.0,
+                "y": 1.0,
+                "z": 2.0
+            },
+            "prefabGuid": "3adf6620f4b2c51438cef3394bf49e9d",
+            "isOpenDoorFrame": false
+        },
+        {
+            "pieceType": 0,
+            "x": 7,
+            "z": 2,
+            "layer": 2,
+            "localPosition": {
+                "x": 30.0,
+                "y": 8.199999809265137,
+                "z": 10.0
+            },
+            "localRotation": {
+                "x": 0.0,
+                "y": 0.7071068286895752,
+                "z": 0.0,
+                "w": 0.7071068286895752
+            },
+            "localScale": {
+                "x": 2.0,
+                "y": 1.0,
+                "z": 2.0
+            },
+            "prefabGuid": "3adf6620f4b2c51438cef3394bf49e9d",
+            "isOpenDoorFrame": false
+        },
+        {
+            "pieceType": 0,
+            "x": 6,
+            "z": 0,
+            "layer": 2,
+            "localPosition": {
+                "x": 26.0,
+                "y": 8.199999809265137,
+                "z": 2.0
+            },
+            "localRotation": {
+                "x": 0.0,
+                "y": 0.7071068286895752,
+                "z": 0.0,
+                "w": 0.7071068286895752
+            },
+            "localScale": {
+                "x": 2.0,
+                "y": 1.0,
+                "z": 2.0
+            },
+            "prefabGuid": "3adf6620f4b2c51438cef3394bf49e9d",
+            "isOpenDoorFrame": false
+        },
+        {
+            "pieceType": 0,
+            "x": 7,
+            "z": 0,
+            "layer": 2,
+            "localPosition": {
+                "x": 30.0,
+                "y": 8.199999809265137,
+                "z": 2.0
+            },
+            "localRotation": {
+                "x": 0.0,
+                "y": 0.7071068286895752,
+                "z": 0.0,
+                "w": 0.7071068286895752
+            },
+            "localScale": {
+                "x": 2.0,
+                "y": 1.0,
+                "z": 2.0
+            },
+            "prefabGuid": "3adf6620f4b2c51438cef3394bf49e9d",
+            "isOpenDoorFrame": false
+        },
+        {
+            "pieceType": 1,
+            "x": 7,
+            "z": 7,
+            "layer": 0,
+            "localPosition": {
+                "x": 30.0,
+                "y": 0.0,
+                "z": 30.0
+            },
+            "localRotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            },
+            "localScale": {
+                "x": 2.0,
+                "y": 1.600000023841858,
+                "z": 2.0
+            },
+            "prefabGuid": "dda326988ef2494b83e6800d1b2fcd30",
+            "isOpenDoorFrame": false
+        },
+        {
+            "pieceType": 1,
+            "x": 1,
+            "z": 7,
+            "layer": 0,
+            "localPosition": {
+                "x": 6.0,
+                "y": 0.0,
+                "z": 30.0
+            },
+            "localRotation": {
+                "x": 0.0,
+                "y": 0.7071068286895752,
+                "z": 0.0,
+                "w": -0.7071068286895752
+            },
+            "localScale": {
+                "x": 2.0,
+                "y": 1.600000023841858,
+                "z": 2.0
+            },
+            "prefabGuid": "dda326988ef2494b83e6800d1b2fcd30",
+            "isOpenDoorFrame": false
+        },
+        {
+            "pieceType": 1,
+            "x": 1,
+            "z": 1,
+            "layer": 0,
+            "localPosition": {
+                "x": 6.0,
+                "y": 0.0,
+                "z": 6.0
+            },
+            "localRotation": {
+                "x": 0.0,
+                "y": 1.0,
+                "z": 0.0,
+                "w": -4.371138828673793e-8
+            },
+            "localScale": {
+                "x": 2.0,
+                "y": 1.600000023841858,
+                "z": 2.0
+            },
+            "prefabGuid": "dda326988ef2494b83e6800d1b2fcd30",
+            "isOpenDoorFrame": false
+        },
+        {
+            "pieceType": 1,
+            "x": 7,
+            "z": 1,
+            "layer": 0,
+            "localPosition": {
+                "x": 30.0,
+                "y": 0.0,
+                "z": 6.0
+            },
+            "localRotation": {
+                "x": 0.0,
+                "y": 0.7071068286895752,
+                "z": 0.0,
+                "w": 0.7071068286895752
+            },
+            "localScale": {
+                "x": 2.0,
+                "y": 1.600000023841858,
+                "z": 2.0
+            },
+            "prefabGuid": "dda326988ef2494b83e6800d1b2fcd30",
+            "isOpenDoorFrame": false
+        },
+        {
+            "pieceType": 1,
+            "x": 6,
+            "z": 7,
+            "layer": 0,
+            "localPosition": {
+                "x": 26.0,
+                "y": 0.0,
+                "z": 30.0
+            },
+            "localRotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            },
+            "localScale": {
+                "x": 2.0,
+                "y": 1.600000023841858,
+                "z": 2.0
+            },
+            "prefabGuid": "178b2e4ab39c49ddbcd10c1bf4b318f5",
+            "isOpenDoorFrame": false
+        },
+        {
+            "pieceType": 1,
+            "x": 2,
+            "z": 7,
+            "layer": 0,
+            "localPosition": {
+                "x": 10.0,
+                "y": 0.0,
+                "z": 30.0
+            },
+            "localRotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            },
+            "localScale": {
+                "x": 2.0,
+                "y": 1.600000023841858,
+                "z": 2.0
+            },
+            "prefabGuid": "178b2e4ab39c49ddbcd10c1bf4b318f5",
+            "isOpenDoorFrame": false
+        },
+        {
+            "pieceType": 1,
+            "x": 7,
+            "z": 6,
+            "layer": 0,
+            "localPosition": {
+                "x": 30.0,
+                "y": 0.0,
+                "z": 26.0
+            },
+            "localRotation": {
+                "x": 0.0,
+                "y": 0.7071068286895752,
+                "z": 0.0,
+                "w": 0.7071068286895752
+            },
+            "localScale": {
+                "x": 2.0,
+                "y": 1.600000023841858,
+                "z": 2.0
+            },
+            "prefabGuid": "178b2e4ab39c49ddbcd10c1bf4b318f5",
+            "isOpenDoorFrame": false
+        },
+        {
+            "pieceType": 1,
+            "x": 7,
+            "z": 5,
+            "layer": 0,
+            "localPosition": {
+                "x": 30.0,
+                "y": 0.0,
+                "z": 22.0
+            },
+            "localRotation": {
+                "x": 0.0,
+                "y": 0.7071068286895752,
+                "z": 0.0,
+                "w": 0.7071068286895752
+            },
+            "localScale": {
+                "x": 2.0,
+                "y": 1.600000023841858,
+                "z": 2.0
+            },
+            "prefabGuid": "178b2e4ab39c49ddbcd10c1bf4b318f5",
+            "isOpenDoorFrame": false
+        },
+        {
+            "pieceType": 1,
+            "x": 7,
+            "z": 4,
+            "layer": 0,
+            "localPosition": {
+                "x": 30.0,
+                "y": 0.0,
+                "z": 18.0
+            },
+            "localRotation": {
+                "x": 0.0,
+                "y": 0.7071068286895752,
+                "z": 0.0,
+                "w": 0.7071068286895752
+            },
+            "localScale": {
+                "x": 2.0,
+                "y": 1.600000023841858,
+                "z": 2.0
+            },
+            "prefabGuid": "178b2e4ab39c49ddbcd10c1bf4b318f5",
+            "isOpenDoorFrame": false
+        },
+        {
+            "pieceType": 1,
+            "x": 7,
+            "z": 3,
+            "layer": 0,
+            "localPosition": {
+                "x": 30.0,
+                "y": 0.0,
+                "z": 14.0
+            },
+            "localRotation": {
+                "x": 0.0,
+                "y": 0.7071068286895752,
+                "z": 0.0,
+                "w": 0.7071068286895752
+            },
+            "localScale": {
+                "x": 2.0,
+                "y": 1.600000023841858,
+                "z": 2.0
+            },
+            "prefabGuid": "178b2e4ab39c49ddbcd10c1bf4b318f5",
+            "isOpenDoorFrame": false
+        },
+        {
+            "pieceType": 1,
+            "x": 7,
+            "z": 2,
+            "layer": 0,
+            "localPosition": {
+                "x": 30.0,
+                "y": 0.0,
+                "z": 10.0
+            },
+            "localRotation": {
+                "x": 0.0,
+                "y": 0.7071068286895752,
+                "z": 0.0,
+                "w": 0.7071068286895752
+            },
+            "localScale": {
+                "x": 2.0,
+                "y": 1.600000023841858,
+                "z": 2.0
+            },
+            "prefabGuid": "178b2e4ab39c49ddbcd10c1bf4b318f5",
+            "isOpenDoorFrame": false
+        },
+        {
+            "pieceType": 1,
+            "x": 4,
+            "z": 1,
+            "layer": 0,
+            "localPosition": {
+                "x": 18.0,
+                "y": 0.0,
+                "z": 6.0
+            },
+            "localRotation": {
+                "x": 0.0,
+                "y": 1.0,
+                "z": 0.0,
+                "w": -4.371138828673793e-8
+            },
+            "localScale": {
+                "x": 2.0,
+                "y": 1.600000023841858,
+                "z": 2.0
+            },
+            "prefabGuid": "178b2e4ab39c49ddbcd10c1bf4b318f5",
+            "isOpenDoorFrame": false
+        },
+        {
+            "pieceType": 1,
+            "x": 1,
+            "z": 4,
+            "layer": 0,
+            "localPosition": {
+                "x": 6.0,
+                "y": 0.0,
+                "z": 18.0
+            },
+            "localRotation": {
+                "x": 0.0,
+                "y": 0.7071068286895752,
+                "z": 0.0,
+                "w": -0.7071068286895752
+            },
+            "localScale": {
+                "x": 2.0,
+                "y": 1.600000023841858,
+                "z": 2.0
+            },
+            "prefabGuid": "178b2e4ab39c49ddbcd10c1bf4b318f5",
+            "isOpenDoorFrame": false
+        },
+        {
+            "pieceType": 1,
+            "x": 1,
+            "z": 6,
+            "layer": 0,
+            "localPosition": {
+                "x": 6.0,
+                "y": 0.0,
+                "z": 26.0
+            },
+            "localRotation": {
+                "x": 0.0,
+                "y": 0.7071068286895752,
+                "z": 0.0,
+                "w": -0.7071068286895752
+            },
+            "localScale": {
+                "x": 2.0,
+                "y": 1.600000023841858,
+                "z": 2.0
+            },
+            "prefabGuid": "178b2e4ab39c49ddbcd10c1bf4b318f5",
+            "isOpenDoorFrame": false
+        },
+        {
+            "pieceType": 1,
+            "x": 1,
+            "z": 2,
+            "layer": 0,
+            "localPosition": {
+                "x": 6.0,
+                "y": 0.0,
+                "z": 10.0
+            },
+            "localRotation": {
+                "x": 0.0,
+                "y": 0.7071068286895752,
+                "z": 0.0,
+                "w": -0.7071068286895752
+            },
+            "localScale": {
+                "x": 2.0,
+                "y": 1.600000023841858,
+                "z": 2.0
+            },
+            "prefabGuid": "178b2e4ab39c49ddbcd10c1bf4b318f5",
+            "isOpenDoorFrame": false
+        },
+        {
+            "pieceType": 1,
+            "x": 1,
+            "z": 3,
+            "layer": 0,
+            "localPosition": {
+                "x": 6.0,
+                "y": 0.0,
+                "z": 14.0
+            },
+            "localRotation": {
+                "x": 0.0,
+                "y": 0.7071068286895752,
+                "z": 0.0,
+                "w": -0.7071068286895752
+            },
+            "localScale": {
+                "x": 2.0,
+                "y": 1.600000023841858,
+                "z": 2.0
+            },
+            "prefabGuid": "178b2e4ab39c49ddbcd10c1bf4b318f5",
+            "isOpenDoorFrame": false
+        },
+        {
+            "pieceType": 1,
+            "x": 2,
+            "z": 7,
+            "layer": 1,
+            "localPosition": {
+                "x": 10.0,
+                "y": 4.0,
+                "z": 30.0
+            },
+            "localRotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            },
+            "localScale": {
+                "x": 2.0,
+                "y": 1.600000023841858,
+                "z": 2.0
+            },
+            "prefabGuid": "178b2e4ab39c49ddbcd10c1bf4b318f5",
+            "isOpenDoorFrame": false
+        },
+        {
+            "pieceType": 1,
+            "x": 3,
+            "z": 7,
+            "layer": 1,
+            "localPosition": {
+                "x": 14.0,
+                "y": 4.0,
+                "z": 30.0
+            },
+            "localRotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            },
+            "localScale": {
+                "x": 2.0,
+                "y": 1.600000023841858,
+                "z": 2.0
+            },
+            "prefabGuid": "178b2e4ab39c49ddbcd10c1bf4b318f5",
+            "isOpenDoorFrame": false
+        },
+        {
+            "pieceType": 1,
+            "x": 6,
+            "z": 7,
+            "layer": 1,
+            "localPosition": {
+                "x": 26.0,
+                "y": 4.0,
+                "z": 30.0
+            },
+            "localRotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            },
+            "localScale": {
+                "x": 2.0,
+                "y": 1.600000023841858,
+                "z": 2.0
+            },
+            "prefabGuid": "178b2e4ab39c49ddbcd10c1bf4b318f5",
+            "isOpenDoorFrame": false
+        },
+        {
+            "pieceType": 1,
+            "x": 5,
+            "z": 7,
+            "layer": 1,
+            "localPosition": {
+                "x": 22.0,
+                "y": 4.0,
+                "z": 30.0
+            },
+            "localRotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            },
+            "localScale": {
+                "x": 2.0,
+                "y": 1.600000023841858,
+                "z": 2.0
+            },
+            "prefabGuid": "178b2e4ab39c49ddbcd10c1bf4b318f5",
+            "isOpenDoorFrame": false
+        },
+        {
+            "pieceType": 1,
+            "x": 4,
+            "z": 7,
+            "layer": 1,
+            "localPosition": {
+                "x": 18.0,
+                "y": 4.0,
+                "z": 30.0
+            },
+            "localRotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            },
+            "localScale": {
+                "x": 2.0,
+                "y": 1.600000023841858,
+                "z": 2.0
+            },
+            "prefabGuid": "178b2e4ab39c49ddbcd10c1bf4b318f5",
+            "isOpenDoorFrame": false
+        },
+        {
+            "pieceType": 1,
+            "x": 7,
+            "z": 6,
+            "layer": 1,
+            "localPosition": {
+                "x": 30.0,
+                "y": 4.0,
+                "z": 26.0
+            },
+            "localRotation": {
+                "x": 0.0,
+                "y": 0.7071068286895752,
+                "z": 0.0,
+                "w": 0.7071068286895752
+            },
+            "localScale": {
+                "x": 2.0,
+                "y": 1.600000023841858,
+                "z": 2.0
+            },
+            "prefabGuid": "178b2e4ab39c49ddbcd10c1bf4b318f5",
+            "isOpenDoorFrame": false
+        },
+        {
+            "pieceType": 1,
+            "x": 7,
+            "z": 5,
+            "layer": 1,
+            "localPosition": {
+                "x": 30.0,
+                "y": 4.0,
+                "z": 22.0
+            },
+            "localRotation": {
+                "x": 0.0,
+                "y": 0.7071068286895752,
+                "z": 0.0,
+                "w": 0.7071068286895752
+            },
+            "localScale": {
+                "x": 2.0,
+                "y": 1.600000023841858,
+                "z": 2.0
+            },
+            "prefabGuid": "178b2e4ab39c49ddbcd10c1bf4b318f5",
+            "isOpenDoorFrame": false
+        },
+        {
+            "pieceType": 1,
+            "x": 7,
+            "z": 4,
+            "layer": 1,
+            "localPosition": {
+                "x": 30.0,
+                "y": 4.0,
+                "z": 18.0
+            },
+            "localRotation": {
+                "x": 0.0,
+                "y": 0.7071068286895752,
+                "z": 0.0,
+                "w": 0.7071068286895752
+            },
+            "localScale": {
+                "x": 2.0,
+                "y": 1.600000023841858,
+                "z": 2.0
+            },
+            "prefabGuid": "178b2e4ab39c49ddbcd10c1bf4b318f5",
+            "isOpenDoorFrame": false
+        },
+        {
+            "pieceType": 1,
+            "x": 7,
+            "z": 3,
+            "layer": 1,
+            "localPosition": {
+                "x": 30.0,
+                "y": 4.0,
+                "z": 14.0
+            },
+            "localRotation": {
+                "x": 0.0,
+                "y": 0.7071068286895752,
+                "z": 0.0,
+                "w": 0.7071068286895752
+            },
+            "localScale": {
+                "x": 2.0,
+                "y": 1.600000023841858,
+                "z": 2.0
+            },
+            "prefabGuid": "178b2e4ab39c49ddbcd10c1bf4b318f5",
+            "isOpenDoorFrame": false
+        },
+        {
+            "pieceType": 1,
+            "x": 7,
+            "z": 2,
+            "layer": 1,
+            "localPosition": {
+                "x": 30.0,
+                "y": 4.0,
+                "z": 10.0
+            },
+            "localRotation": {
+                "x": 0.0,
+                "y": 0.7071068286895752,
+                "z": 0.0,
+                "w": 0.7071068286895752
+            },
+            "localScale": {
+                "x": 2.0,
+                "y": 1.600000023841858,
+                "z": 2.0
+            },
+            "prefabGuid": "178b2e4ab39c49ddbcd10c1bf4b318f5",
+            "isOpenDoorFrame": false
+        },
+        {
+            "pieceType": 1,
+            "x": 6,
+            "z": 1,
+            "layer": 1,
+            "localPosition": {
+                "x": 26.0,
+                "y": 4.0,
+                "z": 6.0
+            },
+            "localRotation": {
+                "x": 0.0,
+                "y": 1.0,
+                "z": 0.0,
+                "w": -4.371138828673793e-8
+            },
+            "localScale": {
+                "x": 2.0,
+                "y": 1.600000023841858,
+                "z": 2.0
+            },
+            "prefabGuid": "178b2e4ab39c49ddbcd10c1bf4b318f5",
+            "isOpenDoorFrame": false
+        },
+        {
+            "pieceType": 1,
+            "x": 4,
+            "z": 1,
+            "layer": 1,
+            "localPosition": {
+                "x": 18.0,
+                "y": 4.0,
+                "z": 6.0
+            },
+            "localRotation": {
+                "x": 0.0,
+                "y": 1.0,
+                "z": 0.0,
+                "w": -4.371138828673793e-8
+            },
+            "localScale": {
+                "x": 2.0,
+                "y": 1.600000023841858,
+                "z": 2.0
+            },
+            "prefabGuid": "178b2e4ab39c49ddbcd10c1bf4b318f5",
+            "isOpenDoorFrame": false
+        },
+        {
+            "pieceType": 1,
+            "x": 2,
+            "z": 1,
+            "layer": 1,
+            "localPosition": {
+                "x": 10.0,
+                "y": 4.0,
+                "z": 6.0
+            },
+            "localRotation": {
+                "x": 0.0,
+                "y": 1.0,
+                "z": 0.0,
+                "w": -4.371138828673793e-8
+            },
+            "localScale": {
+                "x": 2.0,
+                "y": 1.600000023841858,
+                "z": 2.0
+            },
+            "prefabGuid": "178b2e4ab39c49ddbcd10c1bf4b318f5",
+            "isOpenDoorFrame": false
+        },
+        {
+            "pieceType": 1,
+            "x": 1,
+            "z": 2,
+            "layer": 1,
+            "localPosition": {
+                "x": 6.0,
+                "y": 4.0,
+                "z": 10.0
+            },
+            "localRotation": {
+                "x": 0.0,
+                "y": 0.7071068286895752,
+                "z": 0.0,
+                "w": -0.7071068286895752
+            },
+            "localScale": {
+                "x": 2.0,
+                "y": 1.600000023841858,
+                "z": 2.0
+            },
+            "prefabGuid": "178b2e4ab39c49ddbcd10c1bf4b318f5",
+            "isOpenDoorFrame": false
+        },
+        {
+            "pieceType": 1,
+            "x": 1,
+            "z": 3,
+            "layer": 1,
+            "localPosition": {
+                "x": 6.0,
+                "y": 4.0,
+                "z": 14.0
+            },
+            "localRotation": {
+                "x": 0.0,
+                "y": 0.7071068286895752,
+                "z": 0.0,
+                "w": -0.7071068286895752
+            },
+            "localScale": {
+                "x": 2.0,
+                "y": 1.600000023841858,
+                "z": 2.0
+            },
+            "prefabGuid": "178b2e4ab39c49ddbcd10c1bf4b318f5",
+            "isOpenDoorFrame": false
+        },
+        {
+            "pieceType": 1,
+            "x": 1,
+            "z": 4,
+            "layer": 1,
+            "localPosition": {
+                "x": 6.0,
+                "y": 4.0,
+                "z": 18.0
+            },
+            "localRotation": {
+                "x": 0.0,
+                "y": 0.7071068286895752,
+                "z": 0.0,
+                "w": -0.7071068286895752
+            },
+            "localScale": {
+                "x": 2.0,
+                "y": 1.600000023841858,
+                "z": 2.0
+            },
+            "prefabGuid": "178b2e4ab39c49ddbcd10c1bf4b318f5",
+            "isOpenDoorFrame": false
+        },
+        {
+            "pieceType": 1,
+            "x": 1,
+            "z": 6,
+            "layer": 1,
+            "localPosition": {
+                "x": 6.0,
+                "y": 4.0,
+                "z": 26.0
+            },
+            "localRotation": {
+                "x": 0.0,
+                "y": 0.7071068286895752,
+                "z": 0.0,
+                "w": -0.7071068286895752
+            },
+            "localScale": {
+                "x": 2.0,
+                "y": 1.600000023841858,
+                "z": 2.0
+            },
+            "prefabGuid": "178b2e4ab39c49ddbcd10c1bf4b318f5",
+            "isOpenDoorFrame": false
+        },
+        {
+            "pieceType": 1,
+            "x": 1,
+            "z": 7,
+            "layer": 1,
+            "localPosition": {
+                "x": 6.0,
+                "y": 4.0,
+                "z": 30.0
+            },
+            "localRotation": {
+                "x": 0.0,
+                "y": 0.7071068286895752,
+                "z": 0.0,
+                "w": -0.7071068286895752
+            },
+            "localScale": {
+                "x": 2.0,
+                "y": 1.600000023841858,
+                "z": 2.0
+            },
+            "prefabGuid": "dda326988ef2494b83e6800d1b2fcd30",
+            "isOpenDoorFrame": false
+        },
+        {
+            "pieceType": 1,
+            "x": 1,
+            "z": 1,
+            "layer": 1,
+            "localPosition": {
+                "x": 6.0,
+                "y": 4.0,
+                "z": 6.0
+            },
+            "localRotation": {
+                "x": 0.0,
+                "y": 1.0,
+                "z": 0.0,
+                "w": -4.371138828673793e-8
+            },
+            "localScale": {
+                "x": 2.0,
+                "y": 1.600000023841858,
+                "z": 2.0
+            },
+            "prefabGuid": "dda326988ef2494b83e6800d1b2fcd30",
+            "isOpenDoorFrame": false
+        },
+        {
+            "pieceType": 1,
+            "x": 7,
+            "z": 1,
+            "layer": 1,
+            "localPosition": {
+                "x": 30.0,
+                "y": 4.0,
+                "z": 6.0
+            },
+            "localRotation": {
+                "x": 0.0,
+                "y": 0.7071068286895752,
+                "z": 0.0,
+                "w": 0.7071068286895752
+            },
+            "localScale": {
+                "x": 2.0,
+                "y": 1.600000023841858,
+                "z": 2.0
+            },
+            "prefabGuid": "dda326988ef2494b83e6800d1b2fcd30",
+            "isOpenDoorFrame": false
+        },
+        {
+            "pieceType": 1,
+            "x": 7,
+            "z": 7,
+            "layer": 1,
+            "localPosition": {
+                "x": 30.0,
+                "y": 4.0,
+                "z": 30.0
+            },
+            "localRotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            },
+            "localScale": {
+                "x": 2.0,
+                "y": 1.600000023841858,
+                "z": 2.0
+            },
+            "prefabGuid": "dda326988ef2494b83e6800d1b2fcd30",
+            "isOpenDoorFrame": false
+        },
+        {
+            "pieceType": 1,
+            "x": 1,
+            "z": 7,
+            "layer": 2,
+            "localPosition": {
+                "x": 6.0,
+                "y": 8.0,
+                "z": 32.0
+            },
+            "localRotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            },
+            "localScale": {
+                "x": 2.0,
+                "y": 1.600000023841858,
+                "z": 2.0
+            },
+            "prefabGuid": "28120ea33f164762afeffba58a662b38",
+            "isOpenDoorFrame": false
+        },
+        {
+            "pieceType": 1,
+            "x": 2,
+            "z": 7,
+            "layer": 2,
+            "localPosition": {
+                "x": 10.0,
+                "y": 8.0,
+                "z": 32.0
+            },
+            "localRotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            },
+            "localScale": {
+                "x": 2.0,
+                "y": 1.600000023841858,
+                "z": 2.0
+            },
+            "prefabGuid": "28120ea33f164762afeffba58a662b38",
+            "isOpenDoorFrame": false
+        },
+        {
+            "pieceType": 1,
+            "x": 3,
+            "z": 7,
+            "layer": 2,
+            "localPosition": {
+                "x": 14.0,
+                "y": 8.0,
+                "z": 32.0
+            },
+            "localRotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            },
+            "localScale": {
+                "x": 2.0,
+                "y": 1.600000023841858,
+                "z": 2.0
+            },
+            "prefabGuid": "28120ea33f164762afeffba58a662b38",
+            "isOpenDoorFrame": false
+        },
+        {
+            "pieceType": 1,
+            "x": 4,
+            "z": 7,
+            "layer": 2,
+            "localPosition": {
+                "x": 18.0,
+                "y": 8.0,
+                "z": 32.0
+            },
+            "localRotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            },
+            "localScale": {
+                "x": 2.0,
+                "y": 1.600000023841858,
+                "z": 2.0
+            },
+            "prefabGuid": "28120ea33f164762afeffba58a662b38",
+            "isOpenDoorFrame": false
+        },
+        {
+            "pieceType": 1,
+            "x": 5,
+            "z": 7,
+            "layer": 2,
+            "localPosition": {
+                "x": 22.0,
+                "y": 8.0,
+                "z": 32.0
+            },
+            "localRotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            },
+            "localScale": {
+                "x": 2.0,
+                "y": 1.600000023841858,
+                "z": 2.0
+            },
+            "prefabGuid": "28120ea33f164762afeffba58a662b38",
+            "isOpenDoorFrame": false
+        },
+        {
+            "pieceType": 1,
+            "x": 6,
+            "z": 7,
+            "layer": 2,
+            "localPosition": {
+                "x": 26.0,
+                "y": 8.0,
+                "z": 32.0
+            },
+            "localRotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            },
+            "localScale": {
+                "x": 2.0,
+                "y": 1.600000023841858,
+                "z": 2.0
+            },
+            "prefabGuid": "28120ea33f164762afeffba58a662b38",
+            "isOpenDoorFrame": false
+        },
+        {
+            "pieceType": 1,
+            "x": 0,
+            "z": 6,
+            "layer": 2,
+            "localPosition": {
+                "x": 4.0,
+                "y": 8.0,
+                "z": 26.0
+            },
+            "localRotation": {
+                "x": 0.0,
+                "y": 0.7071068286895752,
+                "z": 0.0,
+                "w": 0.7071068286895752
+            },
+            "localScale": {
+                "x": 2.0,
+                "y": 1.600000023841858,
+                "z": 2.0
+            },
+            "prefabGuid": "28120ea33f164762afeffba58a662b38",
+            "isOpenDoorFrame": false
+        },
+        {
+            "pieceType": 1,
+            "x": 0,
+            "z": 5,
+            "layer": 2,
+            "localPosition": {
+                "x": 4.0,
+                "y": 8.0,
+                "z": 22.0
+            },
+            "localRotation": {
+                "x": 0.0,
+                "y": 0.7071068286895752,
+                "z": 0.0,
+                "w": 0.7071068286895752
+            },
+            "localScale": {
+                "x": 2.0,
+                "y": 1.600000023841858,
+                "z": 2.0
+            },
+            "prefabGuid": "28120ea33f164762afeffba58a662b38",
+            "isOpenDoorFrame": false
+        },
+        {
+            "pieceType": 1,
+            "x": 0,
+            "z": 4,
+            "layer": 2,
+            "localPosition": {
+                "x": 4.0,
+                "y": 8.0,
+                "z": 18.0
+            },
+            "localRotation": {
+                "x": 0.0,
+                "y": 0.7071068286895752,
+                "z": 0.0,
+                "w": 0.7071068286895752
+            },
+            "localScale": {
+                "x": 2.0,
+                "y": 1.600000023841858,
+                "z": 2.0
+            },
+            "prefabGuid": "28120ea33f164762afeffba58a662b38",
+            "isOpenDoorFrame": false
+        },
+        {
+            "pieceType": 1,
+            "x": 0,
+            "z": 3,
+            "layer": 2,
+            "localPosition": {
+                "x": 4.0,
+                "y": 8.0,
+                "z": 14.0
+            },
+            "localRotation": {
+                "x": 0.0,
+                "y": 0.7071068286895752,
+                "z": 0.0,
+                "w": 0.7071068286895752
+            },
+            "localScale": {
+                "x": 2.0,
+                "y": 1.600000023841858,
+                "z": 2.0
+            },
+            "prefabGuid": "28120ea33f164762afeffba58a662b38",
+            "isOpenDoorFrame": false
+        },
+        {
+            "pieceType": 1,
+            "x": 0,
+            "z": 2,
+            "layer": 2,
+            "localPosition": {
+                "x": 4.0,
+                "y": 8.0,
+                "z": 10.0
+            },
+            "localRotation": {
+                "x": 0.0,
+                "y": 0.7071068286895752,
+                "z": 0.0,
+                "w": 0.7071068286895752
+            },
+            "localScale": {
+                "x": 2.0,
+                "y": 1.600000023841858,
+                "z": 2.0
+            },
+            "prefabGuid": "28120ea33f164762afeffba58a662b38",
+            "isOpenDoorFrame": false
+        },
+        {
+            "pieceType": 1,
+            "x": 0,
+            "z": 7,
+            "layer": 2,
+            "localPosition": {
+                "x": 4.0,
+                "y": 8.0,
+                "z": 30.0
+            },
+            "localRotation": {
+                "x": 0.0,
+                "y": 0.7071068286895752,
+                "z": 0.0,
+                "w": 0.7071068286895752
+            },
+            "localScale": {
+                "x": 2.0,
+                "y": 1.600000023841858,
+                "z": 2.0
+            },
+            "prefabGuid": "28120ea33f164762afeffba58a662b38",
+            "isOpenDoorFrame": false
+        },
+        {
+            "pieceType": 1,
+            "x": 0,
+            "z": 1,
+            "layer": 2,
+            "localPosition": {
+                "x": 4.0,
+                "y": 8.0,
+                "z": 6.0
+            },
+            "localRotation": {
+                "x": 0.0,
+                "y": 0.7071068286895752,
+                "z": 0.0,
+                "w": 0.7071068286895752
+            },
+            "localScale": {
+                "x": 2.0,
+                "y": 1.600000023841858,
+                "z": 2.0
+            },
+            "prefabGuid": "28120ea33f164762afeffba58a662b38",
+            "isOpenDoorFrame": false
+        },
+        {
+            "pieceType": 1,
+            "x": 7,
+            "z": 1,
+            "layer": 2,
+            "localPosition": {
+                "x": 30.0,
+                "y": 8.0,
+                "z": 6.0
+            },
+            "localRotation": {
+                "x": 0.0,
+                "y": 0.7071068286895752,
+                "z": 0.0,
+                "w": 0.7071068286895752
+            },
+            "localScale": {
+                "x": 2.0,
+                "y": 1.600000023841858,
+                "z": 2.0
+            },
+            "prefabGuid": "dda326988ef2494b83e6800d1b2fcd30",
+            "isOpenDoorFrame": false
+        },
+        {
+            "pieceType": 1,
+            "x": 7,
+            "z": 2,
+            "layer": 2,
+            "localPosition": {
+                "x": 30.0,
+                "y": 8.0,
+                "z": 10.0
+            },
+            "localRotation": {
+                "x": 0.0,
+                "y": 0.7071068286895752,
+                "z": 0.0,
+                "w": 0.7071068286895752
+            },
+            "localScale": {
+                "x": 2.0,
+                "y": 1.600000023841858,
+                "z": 2.0
+            },
+            "prefabGuid": "178b2e4ab39c49ddbcd10c1bf4b318f5",
+            "isOpenDoorFrame": false
+        },
+        {
+            "pieceType": 1,
+            "x": 7,
+            "z": 3,
+            "layer": 2,
+            "localPosition": {
+                "x": 30.0,
+                "y": 8.0,
+                "z": 14.0
+            },
+            "localRotation": {
+                "x": 0.0,
+                "y": 0.7071068286895752,
+                "z": 0.0,
+                "w": 0.7071068286895752
+            },
+            "localScale": {
+                "x": 2.0,
+                "y": 1.600000023841858,
+                "z": 2.0
+            },
+            "prefabGuid": "178b2e4ab39c49ddbcd10c1bf4b318f5",
+            "isOpenDoorFrame": false
+        },
+        {
+            "pieceType": 1,
+            "x": 7,
+            "z": 4,
+            "layer": 2,
+            "localPosition": {
+                "x": 30.0,
+                "y": 8.0,
+                "z": 18.0
+            },
+            "localRotation": {
+                "x": 0.0,
+                "y": 0.7071068286895752,
+                "z": 0.0,
+                "w": 0.7071068286895752
+            },
+            "localScale": {
+                "x": 2.0,
+                "y": 1.600000023841858,
+                "z": 2.0
+            },
+            "prefabGuid": "178b2e4ab39c49ddbcd10c1bf4b318f5",
+            "isOpenDoorFrame": false
+        },
+        {
+            "pieceType": 1,
+            "x": 6,
+            "z": 1,
+            "layer": 2,
+            "localPosition": {
+                "x": 26.0,
+                "y": 8.0,
+                "z": 6.0
+            },
+            "localRotation": {
+                "x": 0.0,
+                "y": 1.0,
+                "z": 0.0,
+                "w": -4.371138828673793e-8
+            },
+            "localScale": {
+                "x": 2.0,
+                "y": 1.600000023841858,
+                "z": 2.0
+            },
+            "prefabGuid": "dda326988ef2494b83e6800d1b2fcd30",
+            "isOpenDoorFrame": false
+        },
+        {
+            "pieceType": 1,
+            "x": 6,
+            "z": 5,
+            "layer": 2,
+            "localPosition": {
+                "x": 26.0,
+                "y": 8.0,
+                "z": 22.0
+            },
+            "localRotation": {
+                "x": 0.0,
+                "y": 0.7071068286895752,
+                "z": 0.0,
+                "w": -0.7071068286895752
+            },
+            "localScale": {
+                "x": 2.0,
+                "y": 1.600000023841858,
+                "z": 2.0
+            },
+            "prefabGuid": "dda326988ef2494b83e6800d1b2fcd30",
+            "isOpenDoorFrame": false
+        },
+        {
+            "pieceType": 1,
+            "x": 7,
+            "z": 5,
+            "layer": 2,
+            "localPosition": {
+                "x": 30.0,
+                "y": 8.0,
+                "z": 22.0
+            },
+            "localRotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            },
+            "localScale": {
+                "x": 2.0,
+                "y": 1.600000023841858,
+                "z": 2.0
+            },
+            "prefabGuid": "dda326988ef2494b83e6800d1b2fcd30",
+            "isOpenDoorFrame": false
+        },
+        {
+            "pieceType": 1,
+            "x": 6,
+            "z": 3,
+            "layer": 2,
+            "localPosition": {
+                "x": 26.0,
+                "y": 8.0,
+                "z": 14.0
+            },
+            "localRotation": {
+                "x": 0.0,
+                "y": 0.7071068286895752,
+                "z": 0.0,
+                "w": -0.7071068286895752
+            },
+            "localScale": {
+                "x": 2.0,
+                "y": 1.600000023841858,
+                "z": 2.0
+            },
+            "prefabGuid": "178b2e4ab39c49ddbcd10c1bf4b318f5",
+            "isOpenDoorFrame": false
+        },
+        {
+            "pieceType": 1,
+            "x": 6,
+            "z": 2,
+            "layer": 2,
+            "localPosition": {
+                "x": 26.0,
+                "y": 8.0,
+                "z": 10.0
+            },
+            "localRotation": {
+                "x": 0.0,
+                "y": 0.7071068286895752,
+                "z": 0.0,
+                "w": -0.7071068286895752
+            },
+            "localScale": {
+                "x": 2.0,
+                "y": 1.600000023841858,
+                "z": 2.0
+            },
+            "prefabGuid": "178b2e4ab39c49ddbcd10c1bf4b318f5",
+            "isOpenDoorFrame": false
+        },
+        {
+            "pieceType": 1,
+            "x": 7,
+            "z": 5,
+            "layer": 3,
+            "localPosition": {
+                "x": 30.0,
+                "y": 12.0,
+                "z": 22.0
+            },
+            "localRotation": {
+                "x": 0.0,
+                "y": 0.7071068286895752,
+                "z": 0.0,
+                "w": -0.7071068286895752
+            },
+            "localScale": {
+                "x": 2.0,
+                "y": 1.600000023841858,
+                "z": 2.0
+            },
+            "prefabGuid": "2d9b701b041e49fba07c2ceaf836f0dd",
+            "isOpenDoorFrame": false
+        },
+        {
+            "pieceType": 1,
+            "x": 7,
+            "z": 3,
+            "layer": 3,
+            "localPosition": {
+                "x": 30.0,
+                "y": 12.0,
+                "z": 14.0
+            },
+            "localRotation": {
+                "x": 0.0,
+                "y": 0.7071068286895752,
+                "z": 0.0,
+                "w": -0.7071068286895752
+            },
+            "localScale": {
+                "x": 2.0,
+                "y": 1.600000023841858,
+                "z": 2.0
+            },
+            "prefabGuid": "2d9b701b041e49fba07c2ceaf836f0dd",
+            "isOpenDoorFrame": false
+        },
+        {
+            "pieceType": 1,
+            "x": 7,
+            "z": 4,
+            "layer": 3,
+            "localPosition": {
+                "x": 30.0,
+                "y": 12.0,
+                "z": 18.0
+            },
+            "localRotation": {
+                "x": 0.0,
+                "y": 0.7071068286895752,
+                "z": 0.0,
+                "w": -0.7071068286895752
+            },
+            "localScale": {
+                "x": 2.0,
+                "y": 1.600000023841858,
+                "z": 2.0
+            },
+            "prefabGuid": "2d9b701b041e49fba07c2ceaf836f0dd",
+            "isOpenDoorFrame": false
+        },
+        {
+            "pieceType": 1,
+            "x": 7,
+            "z": 2,
+            "layer": 3,
+            "localPosition": {
+                "x": 30.0,
+                "y": 12.0,
+                "z": 10.0
+            },
+            "localRotation": {
+                "x": 0.0,
+                "y": 0.7071068286895752,
+                "z": 0.0,
+                "w": -0.7071068286895752
+            },
+            "localScale": {
+                "x": 2.0,
+                "y": 1.600000023841858,
+                "z": 2.0
+            },
+            "prefabGuid": "2d9b701b041e49fba07c2ceaf836f0dd",
+            "isOpenDoorFrame": false
+        },
+        {
+            "pieceType": 1,
+            "x": 7,
+            "z": 1,
+            "layer": 3,
+            "localPosition": {
+                "x": 30.0,
+                "y": 12.0,
+                "z": 6.0
+            },
+            "localRotation": {
+                "x": 0.0,
+                "y": 0.7071068286895752,
+                "z": 0.0,
+                "w": -0.7071068286895752
+            },
+            "localScale": {
+                "x": 2.0,
+                "y": 1.600000023841858,
+                "z": 2.0
+            },
+            "prefabGuid": "2d9b701b041e49fba07c2ceaf836f0dd",
+            "isOpenDoorFrame": false
+        },
+        {
+            "pieceType": 1,
+            "x": 6,
+            "z": 5,
+            "layer": 3,
+            "localPosition": {
+                "x": 26.0,
+                "y": 12.0,
+                "z": 22.0
+            },
+            "localRotation": {
+                "x": 0.0,
+                "y": 0.7071068286895752,
+                "z": 0.0,
+                "w": 0.7071068286895752
+            },
+            "localScale": {
+                "x": 2.0,
+                "y": 1.600000023841858,
+                "z": 2.0
+            },
+            "prefabGuid": "2d9b701b041e49fba07c2ceaf836f0dd",
+            "isOpenDoorFrame": false
+        },
+        {
+            "pieceType": 1,
+            "x": 6,
+            "z": 4,
+            "layer": 3,
+            "localPosition": {
+                "x": 26.0,
+                "y": 12.0,
+                "z": 18.0
+            },
+            "localRotation": {
+                "x": 0.0,
+                "y": 0.7071068286895752,
+                "z": 0.0,
+                "w": 0.7071068286895752
+            },
+            "localScale": {
+                "x": 2.0,
+                "y": 1.600000023841858,
+                "z": 2.0
+            },
+            "prefabGuid": "2d9b701b041e49fba07c2ceaf836f0dd",
+            "isOpenDoorFrame": false
+        },
+        {
+            "pieceType": 1,
+            "x": 6,
+            "z": 3,
+            "layer": 3,
+            "localPosition": {
+                "x": 26.0,
+                "y": 12.0,
+                "z": 14.0
+            },
+            "localRotation": {
+                "x": 0.0,
+                "y": 0.7071068286895752,
+                "z": 0.0,
+                "w": 0.7071068286895752
+            },
+            "localScale": {
+                "x": 2.0,
+                "y": 1.600000023841858,
+                "z": 2.0
+            },
+            "prefabGuid": "2d9b701b041e49fba07c2ceaf836f0dd",
+            "isOpenDoorFrame": false
+        },
+        {
+            "pieceType": 1,
+            "x": 6,
+            "z": 2,
+            "layer": 3,
+            "localPosition": {
+                "x": 26.0,
+                "y": 12.0,
+                "z": 10.0
+            },
+            "localRotation": {
+                "x": 0.0,
+                "y": 0.7071068286895752,
+                "z": 0.0,
+                "w": 0.7071068286895752
+            },
+            "localScale": {
+                "x": 2.0,
+                "y": 1.600000023841858,
+                "z": 2.0
+            },
+            "prefabGuid": "2d9b701b041e49fba07c2ceaf836f0dd",
+            "isOpenDoorFrame": false
+        },
+        {
+            "pieceType": 1,
+            "x": 6,
+            "z": 1,
+            "layer": 3,
+            "localPosition": {
+                "x": 26.0,
+                "y": 12.0,
+                "z": 6.0
+            },
+            "localRotation": {
+                "x": 0.0,
+                "y": 0.7071068286895752,
+                "z": 0.0,
+                "w": 0.7071068286895752
+            },
+            "localScale": {
+                "x": 2.0,
+                "y": 1.600000023841858,
+                "z": 2.0
+            },
+            "prefabGuid": "2d9b701b041e49fba07c2ceaf836f0dd",
+            "isOpenDoorFrame": false
+        },
+        {
+            "pieceType": 1,
+            "x": 1,
+            "z": 0,
+            "layer": 2,
+            "localPosition": {
+                "x": 6.0,
+                "y": 8.0,
+                "z": 4.0
+            },
+            "localRotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            },
+            "localScale": {
+                "x": 2.0,
+                "y": 1.600000023841858,
+                "z": 2.0
+            },
+            "prefabGuid": "28120ea33f164762afeffba58a662b38",
+            "isOpenDoorFrame": false
+        },
+        {
+            "pieceType": 1,
+            "x": 2,
+            "z": 0,
+            "layer": 2,
+            "localPosition": {
+                "x": 10.0,
+                "y": 8.0,
+                "z": 4.0
+            },
+            "localRotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            },
+            "localScale": {
+                "x": 2.0,
+                "y": 1.600000023841858,
+                "z": 2.0
+            },
+            "prefabGuid": "28120ea33f164762afeffba58a662b38",
+            "isOpenDoorFrame": false
+        },
+        {
+            "pieceType": 1,
+            "x": 3,
+            "z": 0,
+            "layer": 2,
+            "localPosition": {
+                "x": 14.0,
+                "y": 8.0,
+                "z": 4.0
+            },
+            "localRotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            },
+            "localScale": {
+                "x": 2.0,
+                "y": 1.600000023841858,
+                "z": 2.0
+            },
+            "prefabGuid": "28120ea33f164762afeffba58a662b38",
+            "isOpenDoorFrame": false
+        },
+        {
+            "pieceType": 1,
+            "x": 4,
+            "z": 0,
+            "layer": 2,
+            "localPosition": {
+                "x": 18.0,
+                "y": 8.0,
+                "z": 4.0
+            },
+            "localRotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            },
+            "localScale": {
+                "x": 2.0,
+                "y": 1.600000023841858,
+                "z": 2.0
+            },
+            "prefabGuid": "28120ea33f164762afeffba58a662b38",
+            "isOpenDoorFrame": false
+        },
+        {
+            "pieceType": 1,
+            "x": 5,
+            "z": 0,
+            "layer": 2,
+            "localPosition": {
+                "x": 22.0,
+                "y": 8.0,
+                "z": 4.0
+            },
+            "localRotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            },
+            "localScale": {
+                "x": 2.0,
+                "y": 1.600000023841858,
+                "z": 2.0
+            },
+            "prefabGuid": "28120ea33f164762afeffba58a662b38",
+            "isOpenDoorFrame": false
+        },
+        {
+            "pieceType": 1,
+            "x": 7,
+            "z": 7,
+            "layer": 2,
+            "localPosition": {
+                "x": 30.0,
+                "y": 8.0,
+                "z": 32.0
+            },
+            "localRotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            },
+            "localScale": {
+                "x": 2.0,
+                "y": 1.600000023841858,
+                "z": 2.0
+            },
+            "prefabGuid": "28120ea33f164762afeffba58a662b38",
+            "isOpenDoorFrame": false
+        },
+        {
+            "pieceType": 1,
+            "x": 7,
+            "z": 6,
+            "layer": 2,
+            "localPosition": {
+                "x": 32.0,
+                "y": 8.0,
+                "z": 26.0
+            },
+            "localRotation": {
+                "x": 0.0,
+                "y": 0.7071068286895752,
+                "z": 0.0,
+                "w": 0.7071068286895752
+            },
+            "localScale": {
+                "x": 2.0,
+                "y": 1.600000023841858,
+                "z": 2.0
+            },
+            "prefabGuid": "28120ea33f164762afeffba58a662b38",
+            "isOpenDoorFrame": false
+        },
+        {
+            "pieceType": 1,
+            "x": 7,
+            "z": 7,
+            "layer": 2,
+            "localPosition": {
+                "x": 32.0,
+                "y": 8.0,
+                "z": 30.0
+            },
+            "localRotation": {
+                "x": 0.0,
+                "y": 0.7071068286895752,
+                "z": 0.0,
+                "w": 0.7071068286895752
+            },
+            "localScale": {
+                "x": 2.0,
+                "y": 1.600000023841858,
+                "z": 2.0
+            },
+            "prefabGuid": "28120ea33f164762afeffba58a662b38",
+            "isOpenDoorFrame": false
+        },
+        {
+            "pieceType": 1,
+            "x": 5,
+            "z": 7,
+            "layer": 0,
+            "localPosition": {
+                "x": 22.0,
+                "y": 0.0,
+                "z": 30.0
+            },
+            "localRotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            },
+            "localScale": {
+                "x": 2.0,
+                "y": 1.600000023841858,
+                "z": 2.0
+            },
+            "prefabGuid": "51d3cdf1cddf4ffb87661a9d9c183897",
+            "isOpenDoorFrame": false
+        },
+        {
+            "pieceType": 1,
+            "x": 3,
+            "z": 7,
+            "layer": 0,
+            "localPosition": {
+                "x": 14.0,
+                "y": 0.0,
+                "z": 30.0
+            },
+            "localRotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            },
+            "localScale": {
+                "x": 2.0,
+                "y": 1.600000023841858,
+                "z": 2.0
+            },
+            "prefabGuid": "51d3cdf1cddf4ffb87661a9d9c183897",
+            "isOpenDoorFrame": false
+        },
+        {
+            "pieceType": 1,
+            "x": 2,
+            "z": 1,
+            "layer": 0,
+            "localPosition": {
+                "x": 10.0,
+                "y": 0.0,
+                "z": 6.0
+            },
+            "localRotation": {
+                "x": 0.0,
+                "y": 1.0,
+                "z": 0.0,
+                "w": -4.371138828673793e-8
+            },
+            "localScale": {
+                "x": 2.0,
+                "y": 1.600000023841858,
+                "z": 2.0
+            },
+            "prefabGuid": "51d3cdf1cddf4ffb87661a9d9c183897",
+            "isOpenDoorFrame": false
+        },
+        {
+            "pieceType": 1,
+            "x": 6,
+            "z": 1,
+            "layer": 0,
+            "localPosition": {
+                "x": 26.0,
+                "y": 0.0,
+                "z": 6.0
+            },
+            "localRotation": {
+                "x": 0.0,
+                "y": 1.0,
+                "z": 0.0,
+                "w": -4.371138828673793e-8
+            },
+            "localScale": {
+                "x": 2.0,
+                "y": 1.600000023841858,
+                "z": 2.0
+            },
+            "prefabGuid": "51d3cdf1cddf4ffb87661a9d9c183897",
+            "isOpenDoorFrame": false
+        },
+        {
+            "pieceType": 1,
+            "x": 3,
+            "z": 1,
+            "layer": 0,
+            "localPosition": {
+                "x": 14.0,
+                "y": 0.0,
+                "z": 6.0
+            },
+            "localRotation": {
+                "x": 0.0,
+                "y": 0.7071068286895752,
+                "z": 0.0,
+                "w": 0.7071068286895752
+            },
+            "localScale": {
+                "x": 2.0,
+                "y": 1.600000023841858,
+                "z": 2.0
+            },
+            "prefabGuid": "dda326988ef2494b83e6800d1b2fcd30",
+            "isOpenDoorFrame": false
+        },
+        {
+            "pieceType": 1,
+            "x": 3,
+            "z": 1,
+            "layer": 1,
+            "localPosition": {
+                "x": 14.0,
+                "y": 4.0,
+                "z": 6.0
+            },
+            "localRotation": {
+                "x": 0.0,
+                "y": 0.7071068286895752,
+                "z": 0.0,
+                "w": 0.7071068286895752
+            },
+            "localScale": {
+                "x": 2.0,
+                "y": 1.600000023841858,
+                "z": 2.0
+            },
+            "prefabGuid": "dda326988ef2494b83e6800d1b2fcd30",
+            "isOpenDoorFrame": false
+        },
+        {
+            "pieceType": 1,
+            "x": 3,
+            "z": 2,
+            "layer": 1,
+            "localPosition": {
+                "x": 14.0,
+                "y": 4.0,
+                "z": 10.0
+            },
+            "localRotation": {
+                "x": 0.0,
+                "y": 0.7071068286895752,
+                "z": 0.0,
+                "w": 0.7071068286895752
+            },
+            "localScale": {
+                "x": 2.0,
+                "y": 1.600000023841858,
+                "z": 2.0
+            },
+            "prefabGuid": "178b2e4ab39c49ddbcd10c1bf4b318f5",
+            "isOpenDoorFrame": false
+        },
+        {
+            "pieceType": 1,
+            "x": 3,
+            "z": 3,
+            "layer": 1,
+            "localPosition": {
+                "x": 14.0,
+                "y": 4.0,
+                "z": 14.0
+            },
+            "localRotation": {
+                "x": 0.0,
+                "y": 0.7071068286895752,
+                "z": 0.0,
+                "w": 0.7071068286895752
+            },
+            "localScale": {
+                "x": 2.0,
+                "y": 1.600000023841858,
+                "z": 2.0
+            },
+            "prefabGuid": "178b2e4ab39c49ddbcd10c1bf4b318f5",
+            "isOpenDoorFrame": false
+        },
+        {
+            "pieceType": 1,
+            "x": 3,
+            "z": 4,
+            "layer": 1,
+            "localPosition": {
+                "x": 14.0,
+                "y": 4.0,
+                "z": 18.0
+            },
+            "localRotation": {
+                "x": 0.0,
+                "y": 0.7071068286895752,
+                "z": 0.0,
+                "w": 0.7071068286895752
+            },
+            "localScale": {
+                "x": 2.0,
+                "y": 1.600000023841858,
+                "z": 2.0
+            },
+            "prefabGuid": "178b2e4ab39c49ddbcd10c1bf4b318f5",
+            "isOpenDoorFrame": false
+        },
+        {
+            "pieceType": 1,
+            "x": 3,
+            "z": 5,
+            "layer": 1,
+            "localPosition": {
+                "x": 14.0,
+                "y": 4.0,
+                "z": 22.0
+            },
+            "localRotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            },
+            "localScale": {
+                "x": 2.0,
+                "y": 1.600000023841858,
+                "z": 2.0
+            },
+            "prefabGuid": "dda326988ef2494b83e6800d1b2fcd30",
+            "isOpenDoorFrame": false
+        },
+        {
+            "pieceType": 1,
+            "x": 2,
+            "z": 5,
+            "layer": 1,
+            "localPosition": {
+                "x": 10.0,
+                "y": 4.0,
+                "z": 22.0
+            },
+            "localRotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            },
+            "localScale": {
+                "x": 2.0,
+                "y": 1.600000023841858,
+                "z": 2.0
+            },
+            "prefabGuid": "178b2e4ab39c49ddbcd10c1bf4b318f5",
+            "isOpenDoorFrame": false
+        },
+        {
+            "pieceType": 1,
+            "x": 2,
+            "z": 5,
+            "layer": 0,
+            "localPosition": {
+                "x": 10.0,
+                "y": 0.0,
+                "z": 22.0
+            },
+            "localRotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            },
+            "localScale": {
+                "x": 2.0,
+                "y": 1.600000023841858,
+                "z": 2.0
+            },
+            "prefabGuid": "178b2e4ab39c49ddbcd10c1bf4b318f5",
+            "isOpenDoorFrame": false
+        },
+        {
+            "pieceType": 1,
+            "x": 1,
+            "z": 5,
+            "layer": 1,
+            "localPosition": {
+                "x": 6.0,
+                "y": 4.0,
+                "z": 22.0
+            },
+            "localRotation": {
+                "x": 0.0,
+                "y": 0.7071068286895752,
+                "z": 0.0,
+                "w": -0.7071068286895752
+            },
+            "localScale": {
+                "x": 2.0,
+                "y": 1.600000023841858,
+                "z": 2.0
+            },
+            "prefabGuid": "dda326988ef2494b83e6800d1b2fcd30",
+            "isOpenDoorFrame": false
+        },
+        {
+            "pieceType": 1,
+            "x": 1,
+            "z": 5,
+            "layer": 0,
+            "localPosition": {
+                "x": 6.0,
+                "y": 0.0,
+                "z": 22.0
+            },
+            "localRotation": {
+                "x": 0.0,
+                "y": 0.7071068286895752,
+                "z": 0.0,
+                "w": -0.7071068286895752
+            },
+            "localScale": {
+                "x": 2.0,
+                "y": 1.600000023841858,
+                "z": 2.0
+            },
+            "prefabGuid": "dda326988ef2494b83e6800d1b2fcd30",
+            "isOpenDoorFrame": false
+        },
+        {
+            "pieceType": 1,
+            "x": 3,
+            "z": 3,
+            "layer": 0,
+            "localPosition": {
+                "x": 14.0,
+                "y": 0.0,
+                "z": 14.0
+            },
+            "localRotation": {
+                "x": 0.0,
+                "y": 0.7071068286895752,
+                "z": 0.0,
+                "w": 0.7071068286895752
+            },
+            "localScale": {
+                "x": 2.0,
+                "y": 1.600000023841858,
+                "z": 2.0
+            },
+            "prefabGuid": "178b2e4ab39c49ddbcd10c1bf4b318f5",
+            "isOpenDoorFrame": false
+        },
+        {
+            "pieceType": 1,
+            "x": 3,
+            "z": 5,
+            "layer": 0,
+            "localPosition": {
+                "x": 14.0,
+                "y": 0.0,
+                "z": 22.0
+            },
+            "localRotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            },
+            "localScale": {
+                "x": 2.0,
+                "y": 1.600000023841858,
+                "z": 2.0
+            },
+            "prefabGuid": "dda326988ef2494b83e6800d1b2fcd30",
+            "isOpenDoorFrame": false
+        },
+        {
+            "pieceType": 1,
+            "x": 5,
+            "z": 1,
+            "layer": 0,
+            "localPosition": {
+                "x": 22.0,
+                "y": 0.0,
+                "z": 6.0
+            },
+            "localRotation": {
+                "x": 0.0,
+                "y": 1.0,
+                "z": 0.0,
+                "w": -4.371138828673793e-8
+            },
+            "localScale": {
+                "x": 2.0,
+                "y": 1.600000023841858,
+                "z": 2.0
+            },
+            "prefabGuid": "178b2e4ab39c49ddbcd10c1bf4b318f5",
+            "isOpenDoorFrame": false
+        },
+        {
+            "pieceType": 1,
+            "x": 5,
+            "z": 1,
+            "layer": 1,
+            "localPosition": {
+                "x": 22.0,
+                "y": 4.0,
+                "z": 6.0
+            },
+            "localRotation": {
+                "x": 0.0,
+                "y": 1.0,
+                "z": 0.0,
+                "w": -4.371138828673793e-8
+            },
+            "localScale": {
+                "x": 2.0,
+                "y": 1.600000023841858,
+                "z": 2.0
+            },
+            "prefabGuid": "178b2e4ab39c49ddbcd10c1bf4b318f5",
+            "isOpenDoorFrame": false
+        },
+        {
+            "pieceType": 1,
+            "x": 3,
+            "z": 4,
+            "layer": 0,
+            "localPosition": {
+                "x": 14.0,
+                "y": 0.0,
+                "z": 18.0
+            },
+            "localRotation": {
+                "x": 0.0,
+                "y": 0.7071068286895752,
+                "z": 0.0,
+                "w": 0.7071068286895752
+            },
+            "localScale": {
+                "x": 2.0,
+                "y": 1.600000023841858,
+                "z": 2.0
+            },
+            "prefabGuid": "51d3cdf1cddf4ffb87661a9d9c183897",
+            "isOpenDoorFrame": false
+        },
+        {
+            "pieceType": 1,
+            "x": 6,
+            "z": 6,
+            "layer": 0,
+            "localPosition": {
+                "x": 26.0,
+                "y": 0.0,
+                "z": 26.0
+            },
+            "localRotation": {
+                "x": 0.0,
+                "y": 0.7071068286895752,
+                "z": 0.0,
+                "w": 0.7071068286895752
+            },
+            "localScale": {
+                "x": 2.0,
+                "y": 1.600000023841858,
+                "z": 2.0
+            },
+            "prefabGuid": "91bb392de9404ba190670ddefdd919c0",
+            "isOpenDoorFrame": false
+        },
+        {
+            "pieceType": 1,
+            "x": 6,
+            "z": 6,
+            "layer": 1,
+            "localPosition": {
+                "x": 26.0,
+                "y": 4.0,
+                "z": 26.0
+            },
+            "localRotation": {
+                "x": 0.0,
+                "y": 0.7071068286895752,
+                "z": 0.0,
+                "w": 0.7071068286895752
+            },
+            "localScale": {
+                "x": 2.0,
+                "y": 1.600000023841858,
+                "z": 2.0
+            },
+            "prefabGuid": "91bb392de9404ba190670ddefdd919c0",
+            "isOpenDoorFrame": false
+        },
+        {
+            "pieceType": 1,
+            "x": 6,
+            "z": 2,
+            "layer": 1,
+            "localPosition": {
+                "x": 26.0,
+                "y": 4.0,
+                "z": 10.0
+            },
+            "localRotation": {
+                "x": 0.0,
+                "y": 0.7071068286895752,
+                "z": 0.0,
+                "w": 0.7071068286895752
+            },
+            "localScale": {
+                "x": 2.0,
+                "y": 1.600000023841858,
+                "z": 2.0
+            },
+            "prefabGuid": "91bb392de9404ba190670ddefdd919c0",
+            "isOpenDoorFrame": false
+        },
+        {
+            "pieceType": 1,
+            "x": 6,
+            "z": 2,
+            "layer": 0,
+            "localPosition": {
+                "x": 26.0,
+                "y": 0.0,
+                "z": 10.0
+            },
+            "localRotation": {
+                "x": 0.0,
+                "y": 0.7071068286895752,
+                "z": 0.0,
+                "w": 0.7071068286895752
+            },
+            "localScale": {
+                "x": 2.0,
+                "y": 1.600000023841858,
+                "z": 2.0
+            },
+            "prefabGuid": "91bb392de9404ba190670ddefdd919c0",
+            "isOpenDoorFrame": false
+        },
+        {
+            "pieceType": 2,
+            "x": 4,
+            "z": 7,
+            "layer": 0,
+            "localPosition": {
+                "x": 18.0,
+                "y": 0.0,
+                "z": 32.0
+            },
+            "localRotation": {
+                "x": 0.0,
+                "y": 1.0,
+                "z": 0.0,
+                "w": -4.371138828673793e-8
+            },
+            "localScale": {
+                "x": 2.0,
+                "y": 1.600000023841858,
+                "z": 2.0
+            },
+            "prefabGuid": "dfc3fb2241c5e4549b27fadeb9d3030b",
+            "isOpenDoorFrame": true
+        },
+        {
+            "pieceType": 2,
+            "x": 5,
+            "z": 4,
+            "layer": 2,
+            "localPosition": {
+                "x": 24.0,
+                "y": 8.0,
+                "z": 18.0
+            },
+            "localRotation": {
+                "x": 0.0,
+                "y": 0.7071068286895752,
+                "z": 0.0,
+                "w": 0.7071068286895752
+            },
+            "localScale": {
+                "x": 2.0,
+                "y": 1.600000023841858,
+                "z": 2.0
+            },
+            "prefabGuid": "dfc3fb2241c5e4549b27fadeb9d3030b",
+            "isOpenDoorFrame": true
+        },
+        {
+            "pieceType": 2,
+            "x": 3,
+            "z": 2,
+            "layer": 0,
+            "localPosition": {
+                "x": 16.0,
+                "y": 0.0,
+                "z": 10.0
+            },
+            "localRotation": {
+                "x": 0.0,
+                "y": 0.7071068286895752,
+                "z": 0.0,
+                "w": -0.7071068286895752
+            },
+            "localScale": {
+                "x": 2.0,
+                "y": 1.600000023841858,
+                "z": 2.0
+            },
+            "prefabGuid": "dfc3fb2241c5e4549b27fadeb9d3030b",
+            "isOpenDoorFrame": true
+        },
+        {
+            "pieceType": 3,
+            "x": 3,
+            "z": 2,
+            "layer": 2,
+            "localPosition": {
+                "x": 14.0,
+                "y": 8.0,
+                "z": 10.0
+            },
+            "localRotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            },
+            "localScale": {
+                "x": 2.0,
+                "y": 2.0,
+                "z": 2.0
+            },
+            "prefabGuid": "dd15e51b3ad44fffa35deb2bcb4da432",
+            "isOpenDoorFrame": false
+        },
+        {
+            "pieceType": 3,
+            "x": 2,
+            "z": 2,
+            "layer": 2,
+            "localPosition": {
+                "x": 10.0,
+                "y": 8.0,
+                "z": 10.0
+            },
+            "localRotation": {
+                "x": 0.0,
+                "y": 0.7071068286895752,
+                "z": 0.0,
+                "w": 0.7071068286895752
+            },
+            "localScale": {
+                "x": 2.0,
+                "y": 2.0,
+                "z": 2.0
+            },
+            "prefabGuid": "eaa1a243053248f68b46c241fedad752",
+            "isOpenDoorFrame": false
+        },
+        {
+            "pieceType": 3,
+            "x": 4,
+            "z": 2,
+            "layer": 2,
+            "localPosition": {
+                "x": 18.0,
+                "y": 8.0,
+                "z": 10.0
+            },
+            "localRotation": {
+                "x": 0.0,
+                "y": 0.7071068286895752,
+                "z": 0.0,
+                "w": 0.7071068286895752
+            },
+            "localScale": {
+                "x": 2.0,
+                "y": 2.0,
+                "z": 2.0
+            },
+            "prefabGuid": "eaa1a243053248f68b46c241fedad752",
+            "isOpenDoorFrame": false
+        },
+        {
+            "pieceType": 3,
+            "x": 3,
+            "z": 5,
+            "layer": 0,
+            "localPosition": {
+                "x": 14.0,
+                "y": 0.0,
+                "z": 22.0
+            },
+            "localRotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            },
+            "localScale": {
+                "x": 2.0,
+                "y": 2.0,
+                "z": 2.0
+            },
+            "prefabGuid": "f2a3612082e94abebed44657f3d6840f",
+            "isOpenDoorFrame": false
+        },
+        {
+            "pieceType": 3,
+            "x": 1,
+            "z": 5,
+            "layer": 0,
+            "localPosition": {
+                "x": 6.0,
+                "y": 0.0,
+                "z": 22.0
+            },
+            "localRotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            },
+            "localScale": {
+                "x": 2.0,
+                "y": 2.0,
+                "z": 2.0
+            },
+            "prefabGuid": "a967f337d36abc24ca6a63932e01861c",
+            "isOpenDoorFrame": false
+        },
+        {
+            "pieceType": 3,
+            "x": 2,
+            "z": 5,
+            "layer": 0,
+            "localPosition": {
+                "x": 10.0,
+                "y": 0.0,
+                "z": 22.0
+            },
+            "localRotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            },
+            "localScale": {
+                "x": 2.0,
+                "y": 2.0,
+                "z": 2.0
+            },
+            "prefabGuid": "063b7bbba1fa4844893677819631d889",
+            "isOpenDoorFrame": false
+        },
+        {
+            "pieceType": 3,
+            "x": 1,
+            "z": 1,
+            "layer": 0,
+            "localPosition": {
+                "x": 6.0,
+                "y": 0.0,
+                "z": 6.0
+            },
+            "localRotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            },
+            "localScale": {
+                "x": 2.0,
+                "y": 2.0,
+                "z": 2.0
+            },
+            "prefabGuid": "dd15e51b3ad44fffa35deb2bcb4da432",
+            "isOpenDoorFrame": false
+        },
+        {
+            "pieceType": 3,
+            "x": 1,
+            "z": 2,
+            "layer": 0,
+            "localPosition": {
+                "x": 6.0,
+                "y": 0.0,
+                "z": 10.0
+            },
+            "localRotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            },
+            "localScale": {
+                "x": 2.0,
+                "y": 2.0,
+                "z": 2.0
+            },
+            "prefabGuid": "eaa1a243053248f68b46c241fedad752",
+            "isOpenDoorFrame": false
+        }
+    ]
+}
